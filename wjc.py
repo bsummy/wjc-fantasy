@@ -70,13 +70,13 @@ def load_submissions():
 
 
 def load_podium():
-    """predictions.csv (team,gold,silver,bronze) + medals.json ({"gold":..,"silver":..,"bronze":..,"mvp":"First Last"}, filled in after the final)."""
+    """predictions.csv (team,gold,silver,bronze) + medals.json ({"gold":..,"silver":..,"bronze":..,"mvp":"First Last","spengler":"HC Davos"}, filled in after the final)."""
     preds, medals = {}, None
     path = os.path.join(SUBMISSIONS_DIR, "predictions.csv")
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             for row in csv.DictReader(f):
-                preds[row["team"]] = {**{m: row[m].strip().lower() for m in ("gold", "silver", "bronze")}, "mvp": row.get("mvp", "").strip()}
+                preds[row["team"]] = {**{m: row[m].strip().lower() for m in ("gold", "silver", "bronze")}, "mvp": row.get("mvp", "").strip(), "spengler": row.get("spengler", "").strip()}
     if os.path.exists("medals.json"):
         with open("medals.json", encoding="utf-8") as f:
             medals = json.load(f) or None
@@ -130,11 +130,17 @@ def build(teams, preds, medals):
             if pred["mvp"]:
                 hit = bool(medals and medals.get("mvp") and clean(medals["mvp"]) == clean(pred["mvp"]))
                 players.append({"name": "MVP pick", "pos": "", "line": pred["mvp"], "score": (MVP_BONUS if hit else 0) if medals and medals.get("mvp") else None})
+        tiebreak = 0
+        if pred and pred["spengler"]:
+            known = bool(medals and medals.get("spengler"))
+            tiebreak = int(known and clean(medals["spengler"]) == clean(pred["spengler"]))
+            players.append({"name": "Tiebreaker (Spengler Cup winner)", "pos": "", "line": pred["spengler"], "score": None})
         players.sort(key=lambda p: (p["score"] is not None, p["score"] or 0), reverse=True)
-        out.append({"name": t["name"].replace("-", " ").title(), "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
-    out.sort(key=lambda t: t["score"], reverse=True)
+        out.append({"tiebreak": tiebreak, "name": t["name"].replace("-", " ").title(), "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
+    out.sort(key=lambda t: (t["score"], t["tiebreak"]), reverse=True)
     for i, t in enumerate(out):
         t["rank"] = i + 1
+        del t["tiebreak"]
     return out
 
 

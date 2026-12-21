@@ -66,12 +66,12 @@ def write_submissions(latest, outdir, quiet=False):
 
     with open(f"{outdir}/predictions.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["team", "gold", "silver", "bronze", "mvp"])
+        w.writerow(["team", "gold", "silver", "bronze", "mvp", "spengler"])
         for team, row in latest.items():
             podium = [row[f"{m} medal"].strip() for m in ("Gold", "Silver", "Bronze")]
             if len(set(podium)) != 3 and not quiet:
                 print(f"WARNING {team}: podium repeats a country: {podium}")
-            w.writerow([team] + [c.lower().replace(" ", "-") for c in podium] + [parse_pick(row["Tournament MVP (name + country)"])[0]])
+            w.writerow([team] + [c.lower().replace(" ", "-") for c in podium] + [parse_pick(row["Tournament MVP (name + country)"])[0], row["Tiebreaker: Spengler Cup winner"].strip()])
 
 
 if __name__ == "__main__":

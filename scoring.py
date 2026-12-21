@@ -20,6 +20,7 @@ RULES_TEXT = [
     "Goalies: +0.3 per shot faced, -3 per goal against, +3 per shutout, +50 per goal scored",
     "Podium prediction: 5 per medalist you picked, +3 more if in the exact spot",
     "Tournament MVP pick: +10 if you name the IIHF tournament MVP",
+    "Ties are broken by who picked the Spengler Cup winner",
 ]
 
 
