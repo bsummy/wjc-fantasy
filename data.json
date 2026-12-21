@@ -1,0 +1,12 @@
+{
+ "season": "2026",
+ "rules": [
+  "Forwards: 1.5 per goal, 1 per assist",
+  "Defense: 2 per goal, 1.5 per assist",
+  "Goalies: +0.3 per shot faced, -3 per goal against, +3 per shutout, +50 per goal scored",
+  "Podium prediction: 5 per medalist you picked, +3 more if in the exact spot",
+  "Tournament MVP pick: +10 if you name the IIHF tournament MVP"
+ ],
+ "teams": [],
+ "updated": "2026-12-21T15:59:10+00:00"
+}
