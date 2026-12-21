@@ -1,238 +1,155 @@
-import json
-import requests
+#!/usr/bin/env python3
+"""Pull live WJC stats from TSN, score every submission, write data.json."""
 import csv
-import io
+import json
 import os
+import time
 import unicodedata
-from datetime import datetime
+from datetime import datetime, timezone
 
-URL = "https://stats.sports.bellmedia.ca/sports/hockey/leagues/iihf_juniors/sortablePlayerSeasonStats/"
-PARAMS = {
-    "brand": "tsn",
-    "type": "json",
-    "seasonType": "regularSeason",
-    "season": "2025",
-}
+import requests
+
+from scoring import RULES_TEXT, score_goalie, score_podium, score_skater, MVP_BONUS
+
+BASE = "https://stats.sports.bellmedia.ca/sports/hockey/leagues/iihf_juniors/sortablePlayerSeasonStats/"
+# TSN labels a tournament by the year it starts (Dec 2026 - Jan 2027 -> "2026").
+_now = datetime.now()
+SEASON = os.environ.get("WJC_SEASON") or str(_now.year if _now.month >= 6 else _now.year - 1)
+SUBMISSIONS_DIR = os.environ.get("WJC_SUBMISSIONS", "submissions")
+OUT = os.environ.get("WJC_OUT", "data.json")
+
+TRANSLIT = str.maketrans({"ø": "o", "æ": "ae", "å": "a", "ł": "l", "ß": "ss", "đ": "d", "ð": "d", "þ": "th"})
 
 
-def process_player_submissions():
+def clean(name):
+    """Lowercase, strip accents/spaces/punctuation so spellings compare equal."""
+    name = unicodedata.normalize("NFD", name.lower().translate(TRANSLIT))
+    return "".join(c for c in name if c.isascii() and c.isalnum())
+
+
+def fetch(kind):
+    # The timestamp param skips TSN's one-hour CloudFront cache.
+    params = {"brand": "tsn", "type": "json", "seasonType": "regularSeason", "season": SEASON, "_": int(time.time())}
+    r = requests.get(BASE + kind, params=params, timeout=30)
+    r.raise_for_status()
+    return [p["stats"] for p in r.json()]
+
+
+def load_submissions():
     teams = []
-
-    submissions = [f for f in os.listdir("submissions") if f.endswith(".csv")]
-
-    for submission in submissions:
-        players = {}
-        country_goalie = None
-
-        with open(f"./submissions/{submission}", "r", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-
-            for row in reader:
-                print(row)
-
-                country = row["country"].strip().lower()
-                is_goalie = row["is_goalie"].strip().lower() == "true"
-
-                if is_goalie:
-                    country_goalie = country
-                    continue
-
-                first = row["firstName"].strip().lower()
-                last = row["lastName"].strip().lower()
-
-                player_key = clean(first + last)
-                if player_key in players:
-                    print(f"Duplicate player found: {first} {last}")
-                else:
-                    players[player_key] = {
-                        "first_name": first,
-                        "last_name": last,
-                        "country": country,
-                        "score": None,
-                        "found": False,
-                    }
-
-        submission_name = submission.split(".")[0]
-        teams.append(
-            {
-                "submission": submission_name,
-                "players": players,
-                "score": 0,
-                "country_goalie": country_goalie,
-                "goalie_score": None,
-                "goalie_found": False,
-            }
-        )
-
-    return teams
-
-
-def compute_scores(teams, url, params):
-    print("Computing scores for skaters...")
-    skaters = requests.get(url + "skater", params=params)
-    skaters = skaters.json()
-    teams = get_result_set_scores(skaters, teams)
-
-    print("Computing scores for goalies...")
-    goalies = requests.get(url + "goaltender", params=params)
-    goalies = goalies.json()
-
-    teams = get_result_set_scores(goalies, teams)
-    return teams
-
-
-def assign_player_scores(player):
-    if player["position"] in ("C", "RW", "LW", "F", "Winger"):
-        return (
-            int(player.get("goals", 0)) * 1.5 + int(player.get("assists", 0)) * 1.0,
-            "F",
-        )
-    if player["position"] in ("D", "LD", "RD"):
-        return (
-            int(player.get("goals", 0)) * 3.0 + int(player.get("assists", 0)) * 2.0,
-            "D",
-        )
-    if player["position"] in ("G"):
-        return (
-            int(player.get("saves", 0)) * 0.15
-            + int(player.get("wins", 0)) * 5.0
-            + int(player.get("shutouts", 0)) * 5.0
-        ) - int(player.get("losses", 0)) * 3, "G"
-    return player
-
-
-def clean(player_name):
-    """Normalize player name for matching: lowercase, remove accents, remove spaces/punctuation"""
-    # Normalize unicode (e.g., é -> e)
-    normalized = unicodedata.normalize("NFD", player_name)
-    # Remove accents
-    ascii_text = normalized.encode("ascii", "ignore").decode("ascii")
-    # Lowercase and strip
-    return ascii_text.strip().lower().replace(" ", "").replace("-", "").replace("'", "")
-
-
-def get_result_set_scores(players, teams):
-    # Track all API player names for debugging
-    api_player_names = set()
-
-    for player in players:
-        score, position = assign_player_scores(player["stats"])
-
-        # GOALIES: assign by country
-        if position == "G":
-            competitor = player["stats"].get("competitor-seo-identifier")
-            if not competitor:
-                continue
-
-            for team in teams:
-                if team["country_goalie"] == competitor.lower():
-                    if team["goalie_score"] is None:
-                        team["goalie_score"] = 0
-                    team["score"] += score
-                    team["goalie_score"] += score
-                    team["goalie_found"] = True
+    for fn in sorted(os.listdir(SUBMISSIONS_DIR)):
+        if not fn.endswith(".csv") or fn == "predictions.csv":
             continue
-
-        # SKATERS: assign by name
-        first_name = player["stats"].get("firstName", "")
-        last_name = player["stats"].get("lastName", "")
-        player_name = clean(first_name + last_name)
-        api_player_names.add(player_name)
-
-        for team in teams:
-            if player_name in team["players"]:
-                if team["players"][player_name]["score"] is None:
-                    team["players"][player_name]["score"] = 0
-                team["score"] += score
-                team["players"][player_name]["score"] += score
-                team["players"][player_name]["found"] = True
-
-    # Debug: Print unmatched players
-    print("\n=== Unmatched Players ===")
-    for team in teams:
-        unmatched = []
-        for player_key, player_data in team["players"].items():
-            if not player_data["found"]:
-                player_clean = clean(
-                    player_data["first_name"] + player_data["last_name"]
-                )
-                unmatched.append(
-                    {
-                        "name": f"{player_data['first_name'].title()} {player_data['last_name'].title()} ({player_data['country']})",
-                        "clean": player_clean,
-                    }
-                )
-
-        if unmatched:
-            print(f"\n{team['submission']} - Unmatched players:")
-            for player_info in unmatched:
-                print(f"  - {player_info['name']}")
-
-                # Try to find similar names in API
-                similar = [
-                    api_name
-                    for api_name in api_player_names
-                    if player_info["clean"] in api_name
-                    or api_name in player_info["clean"]
-                ]
-                if similar:
-                    print(f"    Possible matches in API: {similar[:3]}")
-
+        team = {"name": os.path.splitext(fn)[0], "skaters": {}, "goalie_country": None}
+        with open(os.path.join(SUBMISSIONS_DIR, fn), encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                country = row["country"].strip().lower()
+                if row["is_goalie"].strip().lower() == "true":
+                    team["goalie_country"] = country
+                    continue
+                key = clean(row["firstName"] + row["lastName"])
+                if key in team["skaters"]:
+                    print(f"{fn}: duplicate player {key}")
+                    continue
+                team["skaters"][key] = {
+                    "name": f"{row['firstName'].strip()} {row['lastName'].strip()}",
+                    "country": country,
+                    "score": None,
+                    "line": "not found yet",
+                    "pos": None,
+                }
+        teams.append(team)
     return teams
+
+
+def load_podium():
+    """predictions.csv (team,gold,silver,bronze) + medals.json ({"gold":..,"silver":..,"bronze":..,"mvp":"First Last"}, filled in after the final)."""
+    preds, medals = {}, None
+    path = os.path.join(SUBMISSIONS_DIR, "predictions.csv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                preds[row["team"]] = {**{m: row[m].strip().lower() for m in ("gold", "silver", "bronze")}, "mvp": row.get("mvp", "").strip()}
+    if os.path.exists("medals.json"):
+        with open("medals.json", encoding="utf-8") as f:
+            medals = json.load(f) or None
+    return preds, medals
+
+
+def apply_scores(teams, skaters, goalies):
+    by_country_last = {}
+    for s in skaters:
+        by_country_last.setdefault((s["competitor-seo-identifier"], clean(s["lastName"])), []).append(s)
+    by_name = {clean(s["firstName"] + s["lastName"]): s for s in skaters}
+
+    for team in teams:
+        for key, p in team["skaters"].items():
+            s = by_name.get(key)
+            if s is None:  # fall back to same country + last name when it is unambiguous
+                lasts = clean(p["name"].split()[-1])
+                hits = by_country_last.get((p["country"], lasts), [])
+                s = hits[0] if len(hits) == 1 else None
+            if s is None:
+                continue
+            p["score"], p["pos"] = score_skater(s)
+            p["score"] = round(p["score"], 2)
+            p["line"] = f"{s.get('goals') or 0} G, {s.get('assists') or 0} A in {s.get('gamesPlayed') or 0} GP"
+
+        c = team["goalie_country"]
+        if c:
+            gs = [g for g in goalies if g["competitor-seo-identifier"] == c]
+            shots = sum(float(g.get("shotsAgainst") or 0) for g in gs)
+            saves = sum(float(g.get("saves") or 0) for g in gs)
+            team["goalie"] = {
+                "name": f"Goalies ({c.replace('-', ' ').title()})",
+                "country": c,
+                "pos": "G",
+                "score": round(sum(score_goalie(g) for g in gs), 2) if gs else None,
+                "line": f"{int(saves)} saves / {int(shots)} shots" if gs else "not found yet",
+            }
+
+
+def build(teams, preds, medals):
+    out = []
+    for t in teams:
+        players = list(t["skaters"].values())
+        if t.get("goalie"):
+            players.append(t["goalie"])
+        pred = preds.get(t["name"])
+        if pred:
+            podium = {m: pred[m] for m in ("gold", "silver", "bronze")}
+            pick = " / ".join(f"{m[0].upper()}: {c.replace('-', ' ').title()}" for m, c in podium.items())
+            players.append({"name": "Podium prediction", "pos": "", "line": pick, "score": score_podium(podium, medals) if medals else None})
+            if pred["mvp"]:
+                hit = bool(medals and medals.get("mvp") and clean(medals["mvp"]) == clean(pred["mvp"]))
+                players.append({"name": "MVP pick", "pos": "", "line": pred["mvp"], "score": (MVP_BONUS if hit else 0) if medals and medals.get("mvp") else None})
+        players.sort(key=lambda p: (p["score"] is not None, p["score"] or 0), reverse=True)
+        out.append({"name": t["name"], "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
+    out.sort(key=lambda t: t["score"], reverse=True)
+    for i, t in enumerate(out):
+        t["rank"] = i + 1
+    return out
 
 
 if __name__ == "__main__":
-    teams = process_player_submissions()
-    teams = compute_scores(teams, URL, PARAMS)
-    teams.sort(key=lambda x: x["score"], reverse=True)
-    output = {
-        "teams": [
-            {
-                "rank": idx + 1,
-                "name": team["submission"],
-                "score": round(team["score"], 2),
-                "players": sorted(
-                    [
-                        {
-                            "name": f"{p['first_name'].title()} {p['last_name'].title()}",
-                            "score": round(p["score"], 2) if p["found"] else None,
-                        }
-                        for p in team["players"].values()
-                    ]
-                    + (
-                        [
-                            {
-                                "name": f"Goalie ({team['country_goalie'].title()})",
-                                "score": (
-                                    round(team["goalie_score"], 2)
-                                    if team["goalie_found"]
-                                    else None
-                                ),
-                            }
-                        ]
-                        if team["country_goalie"]
-                        else []
-                    ),
-                    key=lambda x: (
-                        x["score"] is not None and x["score"] > 0,
-                        x["score"] is not None and x["score"] == 0,
-                        x["score"] if x["score"] is not None else -1,
-                    ),
-                    reverse=True,
-                ),
-            }
-            for idx, team in enumerate(teams)
-        ]
-    }
+    teams = load_submissions()
+    skaters, goalies = fetch("skater"), fetch("goaltender")
+    apply_scores(teams, skaters, goalies)
+    for t in teams:
+        for p in t["skaters"].values():
+            if p["score"] is None and skaters:
+                print(f"{t['name']}: no match for {p['name']} ({p['country']})")
+    data = {"season": SEASON, "rules": RULES_TEXT, "teams": build(teams, *load_podium())}
 
-    # Write to scores folder with timestamp
-    os.makedirs("./scores", exist_ok=True)
-    timestamp = datetime.now().strftime("%Y%m%d%H%M%S")
-    filename = f"./scores/scores-{timestamp}.json"
-    with open(filename, "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2)
-
-    # Write latest.json pointing to most recent file
-    latest = {"file": f"scores/scores-{timestamp}.json", "timestamp": timestamp}
-    with open("./latest.json", "w", encoding="utf-8") as f:
-        json.dump(latest, f, indent=2)
+    old = {}
+    if os.path.exists(OUT):
+        with open(OUT, encoding="utf-8") as f:
+            old = json.load(f)
+    # Only bump the timestamp when scores changed, so unchanged runs make no commit.
+    if {k: old.get(k) for k in data} != data:
+        data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        with open(OUT, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=1, ensure_ascii=False)
+        print("wrote", OUT)
+    else:
+        print("no change")

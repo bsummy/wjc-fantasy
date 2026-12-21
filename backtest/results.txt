@@ -1,0 +1,7 @@
+ruleset                                best pick F  D  G    corr w/ wins F  D  G     strong3-weak3 F  D  G
+last year                               17.5 27.0 60.4       0.83 0.69 0.92         8.3 12.2 37.7
+D nerf only                             17.5 19.2 60.4       0.83 0.72 0.92         8.3  8.8 37.7
+D nerf + goalie per-shot (PROPOSED)       17.5 19.2 16.3       0.83 0.72 0.64         8.3  8.8 27.6
+  ...plus 1/win                         17.5 19.2 22.0       0.83 0.72 0.69         8.3  8.8 32.6
+  ...goalie x1.33                       17.5 19.2 21.7       0.83 0.72 0.64         8.3  8.8 36.8
+chosen + team-offense adjust            14.5 13.5 16.3      -0.01 0.21 0.64         0.3  1.5 27.6

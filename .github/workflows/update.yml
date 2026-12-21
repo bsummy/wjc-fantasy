@@ -2,9 +2,12 @@ name: Update Scores
 
 on:
   schedule:
-    # Run at 5:00 AM UTC (11:00 PM CT)
-    - cron: "None"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
+
+concurrency:
+  group: update
+  cancel-in-progress: true
 
 jobs:
   run:
@@ -12,15 +15,17 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-python@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
+          cache: pip
       - run: pip install -r requirements.txt
       - run: python wjc.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add scores/ latest.json
-          git commit -m "Update scores" || echo "No changes"
-          git push
+          git add data.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update scores"
+          git pull --rebase -q && git push
