@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 import requests
 
 import import_form
-from scoring import RULES_TEXT, score_goalie, score_podium, score_skater, MVP_BONUS
+from scoring import RULES_TEXT, score_goalie, score_podium, score_skater, MVP_BONUS, SPENGLER_BONUS
 
 BASE = "https://stats.sports.bellmedia.ca/sports/hockey/leagues/iihf_juniors/sortablePlayerSeasonStats/"
 # TSN labels a tournament by the year it starts (Dec 2026 - Jan 2027 -> "2026").
@@ -130,17 +130,15 @@ def build(teams, preds, medals):
             if pred["mvp"]:
                 hit = bool(medals and medals.get("mvp") and clean(medals["mvp"]) == clean(pred["mvp"]))
                 players.append({"name": "MVP pick", "pos": "", "line": pred["mvp"], "score": (MVP_BONUS if hit else 0) if medals and medals.get("mvp") else None})
-        tiebreak = 0
         if pred and pred["spengler"]:
             known = bool(medals and medals.get("spengler"))
-            tiebreak = int(known and clean(medals["spengler"]) == clean(pred["spengler"]))
-            players.append({"name": "Tiebreaker (Spengler Cup winner)", "pos": "", "line": pred["spengler"], "score": None})
+            hit = known and clean(medals["spengler"]) == clean(pred["spengler"])
+            players.append({"name": "Spengler Cup pick", "pos": "", "line": pred["spengler"], "score": (SPENGLER_BONUS if hit else 0) if known else None})
         players.sort(key=lambda p: (p["score"] is not None, p["score"] or 0), reverse=True)
-        out.append({"tiebreak": tiebreak, "name": t["name"].replace("-", " ").title(), "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
-    out.sort(key=lambda t: (t["score"], t["tiebreak"]), reverse=True)
+        out.append({"name": t["name"].replace("-", " ").title(), "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
+    out.sort(key=lambda t: t["score"], reverse=True)
     for i, t in enumerate(out):
         t["rank"] = i + 1
-        del t["tiebreak"]
     return out
 
 

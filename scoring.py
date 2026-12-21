@@ -13,6 +13,7 @@ G_GOAL = 50.0
 PODIUM_PER_MEDALIST = 5
 PODIUM_EXACT_BONUS = 3
 MVP_BONUS = 10
+SPENGLER_BONUS = 5
 
 RULES_TEXT = [
     "Forwards: 1.5 per goal, 1 per assist",
@@ -20,7 +21,7 @@ RULES_TEXT = [
     "Goalies: +0.3 per shot faced, -3 per goal against, +3 per shutout, +50 per goal scored",
     "Podium prediction: 5 per medalist you picked, +3 more if in the exact spot",
     "Tournament MVP pick: +10 if you name the IIHF tournament MVP",
-    "Ties are broken by who picked the Spengler Cup winner",
+    "Spengler Cup winner pick: +5",
 ]
 
 

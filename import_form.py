@@ -71,7 +71,7 @@ def write_submissions(latest, outdir, quiet=False):
             podium = [row[f"{m} medal"].strip() for m in ("Gold", "Silver", "Bronze")]
             if len(set(podium)) != 3 and not quiet:
                 print(f"WARNING {team}: podium repeats a country: {podium}")
-            w.writerow([team] + [c.lower().replace(" ", "-") for c in podium] + [parse_pick(row["Tournament MVP (name + country)"])[0], row["Tiebreaker: Spengler Cup winner"].strip()])
+            w.writerow([team] + [c.lower().replace(" ", "-") for c in podium] + [parse_pick(row["Tournament MVP (name + country)"])[0], row["Spengler Cup winner"].strip()])
 
 
 if __name__ == "__main__":
