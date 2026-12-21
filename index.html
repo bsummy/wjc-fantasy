@@ -24,6 +24,8 @@
 </head>
 <body>
 <h1>WJC Fantasy 2027</h1>
+<div id="pre" hidden></div>
+<p><button id="expand" hidden>Show all rosters</button></p>
 <table id="board"><thead><tr><th class="n">#</th><th>Team</th><th class="n">Points</th></tr></thead><tbody></tbody></table>
 <p class="muted" id="status">Loading…</p>
 <details><summary>Scoring</summary><ul id="rules"></ul></details>
@@ -32,20 +34,33 @@ const open = new Set();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt = n => n === null ? "–" : n;
 
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSds2XRqFLsa7-uIg8zcIUsVVKb9BAD-tTrds9qxUELiz93omA/viewform";
+let allOpen = false;
+
 function render(d) {
+  document.getElementById("rules").innerHTML = d.rules.map(r => `<li>${esc(r)}</li>`).join("");
+  const pre = document.getElementById("pre"), board = document.getElementById("board"), expand = document.getElementById("expand");
+  pre.hidden = d.locked; board.hidden = !d.locked; expand.hidden = !d.locked;
+  if (!d.locked) {
+    pre.innerHTML = `<p>Rosters lock <b>${new Date(d.lock).toLocaleString()}</b>. Everyone's picks are revealed then.</p>` +
+      `<p>${d.entries || 0} entries so far. <a href="${FORM}">Submit your roster</a></p>`;
+    document.getElementById("status").textContent = "";
+    return;
+  }
+  expand.textContent = allOpen ? "Hide rosters" : "Show all rosters";
   const tb = document.querySelector("#board tbody");
   tb.innerHTML = d.teams.map(t => {
     const rows = t.players.map(p => `<tr><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span></td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("");
     return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}</td><td class="n">${t.score}</td></tr>` +
-      (open.has(t.name) ? `<tr class="detail"><td colspan="3"><table>${rows}</table></td></tr>` : "");
+      (allOpen || open.has(t.name) ? `<tr class="detail"><td colspan="3"><table>${rows}</table></td></tr>` : "");
   }).join("");
-  document.getElementById("rules").innerHTML = d.rules.map(r => `<li>${esc(r)}</li>`).join("");
   document.getElementById("status").textContent = d.updated
     ? "Scores last changed " + new Date(d.updated).toLocaleString() + " · refreshes automatically"
     : "Waiting for the first games · refreshes automatically";
 }
 
 let data = null;
+document.getElementById("expand").addEventListener("click", () => { allOpen = !allOpen; if (data) render(data); });
 document.querySelector("#board tbody").addEventListener("click", e => {
   const tr = e.target.closest("tr.team"); if (!tr) return;
   const k = tr.dataset.t; open.has(k) ? open.delete(k) : open.add(k);

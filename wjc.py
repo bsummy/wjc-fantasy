@@ -3,12 +3,15 @@
 import csv
 import json
 import os
+import io
+import tempfile
 import time
 import unicodedata
 from datetime import datetime, timezone
 
 import requests
 
+import import_form
 from scoring import RULES_TEXT, score_goalie, score_podium, score_skater, MVP_BONUS
 
 BASE = "https://stats.sports.bellmedia.ca/sports/hockey/leagues/iihf_juniors/sortablePlayerSeasonStats/"
@@ -17,6 +20,10 @@ _now = datetime.now()
 SEASON = os.environ.get("WJC_SEASON") or str(_now.year if _now.month >= 6 else _now.year - 1)
 SUBMISSIONS_DIR = os.environ.get("WJC_SUBMISSIONS", "submissions")
 OUT = os.environ.get("WJC_OUT", "data.json")
+# Rosters stay private until this moment (Dec 26 2026, 12:00 CT). Nothing but an entry count is published before it.
+LOCK = datetime.fromisoformat(os.environ.get("WJC_LOCK", "2026-12-26T18:00:00+00:00"))
+# Secret: published-to-web CSV of the form's response sheet (GitHub Actions secret, never committed).
+RESPONSES_CSV_URL = os.environ.get("RESPONSES_CSV_URL", "")
 
 TRANSLIT = str.maketrans({"ø": "o", "æ": "ae", "å": "a", "ł": "l", "ß": "ss", "đ": "d", "ð": "d", "þ": "th"})
 
@@ -124,28 +131,47 @@ def build(teams, preds, medals):
                 hit = bool(medals and medals.get("mvp") and clean(medals["mvp"]) == clean(pred["mvp"]))
                 players.append({"name": "MVP pick", "pos": "", "line": pred["mvp"], "score": (MVP_BONUS if hit else 0) if medals and medals.get("mvp") else None})
         players.sort(key=lambda p: (p["score"] is not None, p["score"] or 0), reverse=True)
-        out.append({"name": t["name"], "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
+        out.append({"name": t["name"].replace("-", " ").title(), "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
     out.sort(key=lambda t: t["score"], reverse=True)
     for i, t in enumerate(out):
         t["rank"] = i + 1
     return out
 
 
+def fetch_responses():
+    if not RESPONSES_CSV_URL:
+        return None
+    r = requests.get(RESPONSES_CSV_URL, params={"_": int(time.time())}, timeout=30)
+    r.raise_for_status()
+    return import_form.latest_rows(csv.DictReader(io.StringIO(r.content.decode("utf-8-sig"))))
+
+
 if __name__ == "__main__":
-    teams = load_submissions()
-    skaters, goalies = fetch("skater"), fetch("goaltender")
-    apply_scores(teams, skaters, goalies)
-    for t in teams:
-        for p in t["skaters"].values():
-            if p["score"] is None and skaters:
-                print(f"{t['name']}: no match for {p['name']} ({p['country']})")
-    data = {"season": SEASON, "rules": RULES_TEXT, "teams": build(teams, *load_podium())}
+    locked = datetime.now(timezone.utc) >= LOCK
+    data = {"season": SEASON, "rules": RULES_TEXT, "lock": LOCK.isoformat(), "locked": locked, "teams": []}
+    tmp = None
+    responses = fetch_responses()
+    if responses is not None:
+        data["entries"] = len(responses)
+        if locked:
+            tmp = tempfile.mkdtemp()
+            import_form.write_submissions(responses, tmp)
+            SUBMISSIONS_DIR = tmp
+    if locked or responses is None:
+        teams = load_submissions()
+        skaters, goalies = fetch("skater"), fetch("goaltender")
+        apply_scores(teams, skaters, goalies)
+        for t in teams:
+            for p in t["skaters"].values():
+                if p["score"] is None and skaters:
+                    print(f"{t['name']}: no match for {p['name']} ({p['country']})")
+        data["teams"] = build(teams, *load_podium())
 
     old = {}
     if os.path.exists(OUT):
         with open(OUT, encoding="utf-8") as f:
             old = json.load(f)
-    # Only bump the timestamp when scores changed, so unchanged runs make no commit.
+    # Only bump the timestamp when something changed, so unchanged runs make no commit.
     if {k: old.get(k) for k in data} != data:
         data["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         with open(OUT, "w", encoding="utf-8") as f:
