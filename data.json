@@ -42,9 +42,9 @@
     {
      "name": "Matias Vanhanen",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "FIN"
     },
     {
@@ -142,17 +142,17 @@
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
      "abbr": "SWE"
     },
     {
      "name": "Oscar Hemming",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "FIN"
     },
     {
@@ -250,17 +250,17 @@
     {
      "name": "Milton Gästrin",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "SWE"
     },
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
      "abbr": "FIN"
     },
     {
@@ -366,9 +366,9 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
      "abbr": "FIN"
     },
     {
@@ -466,17 +466,17 @@
     {
      "name": "Theo Stockselius",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "SWE"
     },
     {
      "name": "Max Westergård",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "FIN"
     },
     {
@@ -574,17 +574,17 @@
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
      "abbr": "SWE"
     },
     {
      "name": "Matias Vanhanen",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "FIN"
     },
     {
@@ -660,116 +660,8 @@
    "rank": 6
   },
   {
-   "name": "Jack Fischer",
-   "score": 1.5,
-   "players": [
-    {
-     "name": "Landon DuPont",
-     "country": "canada",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Wyatt Cullen",
-     "country": "united-states",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "USA"
-    },
-    {
-     "name": "Sascha Boumedienne",
-     "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Lasse Boelius",
-     "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Adam Benák",
-     "country": "czechia",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "abbr": "CZE"
-    },
-    {
-     "name": "Goalies (Switzerland)",
-     "country": "switzerland",
-     "pos": "G",
-     "score": null,
-     "line": "no games yet",
-     "abbr": "SUI"
-    },
-    {
-     "name": "Tobias Krestan",
-     "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Daniels Serkins",
-     "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Linus Loob Trygg",
-     "country": "norway",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "F",
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: Canada / S: United States / B: Sweden",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Jack Ivankovic",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "U.S. Collegiate Selects",
-     "score": null,
-     "abbr": ""
-    }
-   ],
-   "rank": 7
-  },
-  {
    "name": "Paul Fischer",
-   "score": 1.5,
+   "score": 1.8,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -790,17 +682,17 @@
     {
      "name": "Eric Nilson",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "SWE"
     },
     {
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": null,
-     "line": "no games yet",
+     "score": 0.3,
+     "line": "1 saves / 1 shots",
      "abbr": "FIN"
     },
     {
@@ -873,6 +765,114 @@
      "abbr": ""
     }
    ],
+   "rank": 7
+  },
+  {
+   "name": "Jack Fischer",
+   "score": 1.5,
+   "players": [
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Wyatt Cullen",
+     "country": "united-states",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "USA"
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "abbr": "SWE"
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "abbr": "FIN"
+    },
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": 1.5,
+     "line": "1 G, 0 A in 1 GP",
+     "pos": "F",
+     "abbr": "CZE"
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": null,
+     "line": "no games yet",
+     "abbr": "SUI"
+    },
+    {
+     "name": "Tobias Krestan",
+     "country": "germany",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Daniels Serkins",
+     "country": "latvia",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Linus Loob Trygg",
+     "country": "norway",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Jack Ivankovic",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "U.S. Collegiate Selects",
+     "score": null,
+     "abbr": ""
+    }
+   ],
    "rank": 8
   },
   {
@@ -898,17 +898,17 @@
     {
      "name": "Eddie Genborg",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "SWE"
     },
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
      "abbr": "FIN"
     },
     {
@@ -1006,17 +1006,17 @@
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
      "abbr": "SWE"
     },
     {
      "name": "Oscar Hemming",
      "country": "finland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "FIN"
     },
     {
@@ -1092,5 +1092,5 @@
    "rank": 10
   }
  ],
- "updated": "2026-12-26T20:33:27+00:00"
+ "updated": "2026-12-26T20:48:32+00:00"
 }
