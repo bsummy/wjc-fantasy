@@ -14,7 +14,10 @@ import requests
 import import_form
 from scoring import RULES_TEXT, score_goalie, score_podium, score_skater, MVP_BONUS, SPENGLER_BONUS
 
-BASE = "https://stats.sports.bellmedia.ca/sports/hockey/leagues/iihf_juniors/sortablePlayerSeasonStats/"
+TSN = "https://stats.sports.bellmedia.ca/sports/hockey/leagues/iihf_juniors/"
+SEASON_STATS = TSN + "sortablePlayerSeasonStats/"
+SCHEDULE = TSN + "schedule"
+BOXSCORE = "https://next-gen.sports.bellmedia.ca/v2/event/hockey/iihf_juniors/{}/boxscore"
 # TSN labels a tournament by the year it starts (Dec 2026 - Jan 2027 -> "2026").
 _now = datetime.now()
 SEASON = os.environ.get("WJC_SEASON") or str(_now.year if _now.month >= 6 else _now.year - 1)
@@ -34,12 +37,76 @@ def clean(name):
     return "".join(c for c in name if c.isascii() and c.isalnum())
 
 
-def fetch(kind):
-    # The timestamp param skips TSN's one-hour CloudFront cache.
-    params = {"brand": "tsn", "type": "json", "seasonType": "regularSeason", "season": SEASON, "_": int(time.time())}
-    r = requests.get(BASE + kind, params=params, timeout=30)
+def get(url, **params):
+    r = requests.get(url, params={"brand": "tsn", "_": int(time.time()), **params}, timeout=30)
     r.raise_for_status()
-    return [p["stats"] for p in r.json()]
+    return r.json() if r.content else None
+
+
+def fetch(kind):
+    """Season totals. TSN refreshes these slowly, so they are only used for goalie goals (absent from box scores)."""
+    return [p["stats"] for p in get(SEASON_STATS + kind, type="json", seasonType="regularSeason", season=SEASON)]
+
+
+def fetch_live():
+    """Add up every game's live box score into (skaters, goalies), using the same field names as the season totals."""
+    skaters, goalies = {}, {}
+    games = [g for day in get(SCHEDULE, type="json", season=SEASON) for g in find_games(day)]
+    # The schedule leaves out the relegation game; its id sits in a gap in the otherwise consecutive ids.
+    ids = {g["eventId"] for g in games}
+    for i in sorted(set(range(min(ids), max(ids))) - ids) if ids else []:
+        try:
+            games += [g for g in find_games(get(f"{TSN}event/{i}", type="json")) if str(g.get("season")) == SEASON]
+        except requests.HTTPError:
+            pass  # not created yet
+    for game in games:
+        if game["statusID"] == 1:  # not started
+            continue
+        final = game["statusID"] == 4
+        box = get(BOXSCORE.format(game["eventId"]), lang="en")
+        if not box:
+            if final:
+                raise RuntimeError(f"no box score for finished game {game['eventId']}")
+            continue
+        for side in ("top", "bottom"):
+            country = box[side]["competitor"]["seoIdentifier"]
+            cats = box[side].get("playerStatsCategory") or {}
+            for p in (cats.get("skater") or {}).get("playersList", []):
+                t = total(skaters, p["player"], country)
+                for k in ("goals", "assists"):
+                    t[k] += int(p["stats"].get(k) or 0)
+                t["gamesPlayed"] += 1
+            played = [p for p in (cats.get("goaltender") or {}).get("playersList", []) if (p["stats"].get("timeOnIce") or "0:00").strip("0:")]
+            for p in played:
+                t = total(goalies, p["player"], country)
+                for k in ("shotsAgainst", "saves", "goalsAgainst"):
+                    t[k] += int(p["stats"].get(k) or 0)
+                t["gamesPlayed"] += 1
+                # A shutout counts once the game is over and one goalie played all of it.
+                if final and len(played) == 1 and not int(p["stats"].get("goalsAgainst") or 0):
+                    t["shutouts"] += 1
+    if goalies:
+        scored = {(g["competitor-seo-identifier"], clean(g["firstName"] + g["lastName"])): int(g.get("goals") or 0) for g in fetch("goaltender")}
+        for g in goalies.values():
+            g["goals"] = scored.get((g["competitor-seo-identifier"], clean(g["firstName"] + g["lastName"])), 0)
+    return list(skaters.values()), list(goalies.values())
+
+
+def find_games(node):
+    """The schedule nests games at varying depths; a game is any dict with an eventId."""
+    if isinstance(node, dict):
+        if "eventId" in node:
+            return [node]
+        node = list(node.values())
+    return [g for child in node for g in find_games(child)] if isinstance(node, list) else []
+
+
+def total(totals, player, country):
+    return totals.setdefault(player["playerId"], {
+        "firstName": player["firstName"] or "", "lastName": player["lastName"] or "", "position": player["positionShort"],
+        "competitor-seo-identifier": country, "gamesPlayed": 0, "goals": 0, "assists": 0,
+        "shotsAgainst": 0, "saves": 0, "goalsAgainst": 0, "shutouts": 0,
+    })
 
 
 def load_submissions():
@@ -163,7 +230,7 @@ if __name__ == "__main__":
             SUBMISSIONS_DIR = tmp
     if locked:
         teams = load_submissions()
-        skaters, goalies = fetch("skater"), fetch("goaltender")
+        skaters, goalies = fetch_live()
         apply_scores(teams, skaters, goalies)
         for t in teams:
             for p in t["skaters"].values():
