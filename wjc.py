@@ -129,7 +129,7 @@ def load_submissions():
                     "name": f"{row['firstName'].strip()} {row['lastName'].strip()}",
                     "country": country,
                     "score": None,
-                    "line": "not found yet",
+                    "line": "no games yet",
                     "pos": None,
                 }
         teams.append(team)
@@ -179,7 +179,7 @@ def apply_scores(teams, skaters, goalies):
                 "country": c,
                 "pos": "G",
                 "score": round(sum(score_goalie(g) for g in gs), 2) if gs else None,
-                "line": f"{int(saves)} saves / {int(shots)} shots" if gs else "not found yet",
+                "line": f"{int(saves)} saves / {int(shots)} shots" if gs else "no games yet",
             }
 
 
