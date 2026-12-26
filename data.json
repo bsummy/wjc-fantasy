@@ -13,6 +13,7 @@
  "teams": [
   {
    "name": "David Radke",
+   "note": "",
    "score": 9.0,
    "players": [
     {
@@ -131,6 +132,7 @@
   },
   {
    "name": "Beckett Hinchsliff",
+   "note": "",
    "score": 8.0,
    "players": [
     {
@@ -249,6 +251,7 @@
   },
   {
    "name": "Mark Weinstein",
+   "note": "",
    "score": 6.9,
    "players": [
     {
@@ -367,6 +370,7 @@
   },
   {
    "name": "Hassaan Inayatali",
+   "note": "",
    "score": 6.4,
    "players": [
     {
@@ -485,6 +489,7 @@
   },
   {
    "name": "Paul Fischer",
+   "note": "",
    "score": 3.0,
    "players": [
     {
@@ -603,7 +608,8 @@
   },
   {
    "name": "Chris McCorkle",
-   "score": 2.8,
+   "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
+   "score": 2.5,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -613,6 +619,15 @@
      "pos": "D",
      "live": true,
      "abbr": "CAN"
+    },
+    {
+     "name": "Goalies (United States)",
+     "country": "united-states",
+     "pos": "G",
+     "score": null,
+     "line": "no games yet",
+     "live": false,
+     "abbr": "USA"
     },
     {
      "name": "Axel Elofsson",
@@ -635,18 +650,9 @@
     {
      "name": "Václav Nestrašil",
      "country": "czechia",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Goalies (Czechia)",
-     "country": "czechia",
-     "pos": "G",
-     "score": -2.7,
-     "line": "18 saves / 21 shots",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
      "live": false,
      "abbr": "CZE"
     },
@@ -689,9 +695,9 @@
     {
      "name": "Tinus Luc Koblar",
      "country": "norway",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
      "live": false,
      "abbr": "NOR"
     },
@@ -721,6 +727,7 @@
   },
   {
    "name": "Bennett Summy",
+   "note": "",
    "score": 2.3,
    "players": [
     {
@@ -839,6 +846,7 @@
   },
   {
    "name": "Neil Pierre-Louis",
+   "note": "",
    "score": 1.8,
    "players": [
     {
@@ -957,6 +965,7 @@
   },
   {
    "name": "Jack Fischer",
+   "note": "",
    "score": -0.1,
    "players": [
     {
@@ -1075,6 +1084,7 @@
   },
   {
    "name": "Joey Verkerke",
+   "note": "",
    "score": -0.1,
    "players": [
     {
@@ -1193,6 +1203,7 @@
   },
   {
    "name": "Dom Fischer",
+   "note": "",
    "score": -1.1,
    "players": [
     {
@@ -1310,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-26T23:45:22+00:00"
+ "updated": "2026-12-26T23:52:23+00:00"
 }
