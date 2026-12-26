@@ -2,10 +2,10 @@ name: Update Scores
 
 # GitHub delays short cron schedules by hours, so each run loops for ~5.5 hours and then starts the next one.
 # The cron entries only restart the chain if it breaks. A push restarts it with the new code.
+# Scores are committed to the "data" branch, which the page reads directly, so they never trigger a site build.
 on:
   push:
     branches: [main]
-    paths-ignore: [data.json]
   schedule:
     - cron: "*/10 * 26-31 12 *"
     - cron: "*/10 * 1-6 1 *"
@@ -29,21 +29,27 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Update every 10 minutes
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - name: Update every 5 minutes
+        env:
+          WJC_OUT: data/data.json
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
           end=$((SECONDS + 19800))
           while true; do
             python wjc.py || echo "update failed, will retry"
-            git add data.json
-            if ! git diff --cached --quiet; then git commit -qm "Update scores"; fi
-            git pull --rebase -q && git push -q || echo "push failed, will retry"
+            git -C data add data.json
+            if ! git -C data diff --cached --quiet; then git -C data commit -qm "Update scores"; fi
+            git -C data pull --rebase -q && git -C data push -q || echo "push failed, will retry"
             month=$(date -u +%m); day=$(date -u +%d)
             # Tournament window only: Dec 26 - Jan 6
             if ! { [ "$month" = 12 ] && [ "$day" -ge 26 ]; } && ! { [ "$month" = 01 ] && [ "$day" -le 06 ]; }; then exit 0; fi
             [ $SECONDS -ge $end ] && break
-            sleep 600
+            sleep 300
           done
       - name: Start the next run
         if: success()

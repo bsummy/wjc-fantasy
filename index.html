@@ -35,6 +35,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 const fmt = n => n === null ? "–" : n;
 
 const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSds2XRqFLsa7-uIg8zcIUsVVKb9BAD-tTrds9qxUELiz93omA/viewform";
+// Scores live on the "data" branch so updating them does not rebuild the site.
+const DATA = "https://raw.githubusercontent.com/bsummy/wjc-fantasy/data/data.json";
 let allOpen = false;
 
 function render(d) {
@@ -69,7 +71,8 @@ document.querySelector("#board tbody").addEventListener("click", e => {
 
 async function load() {
   try {
-    const r = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
+    const r = await fetch(DATA + "?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
     data = await r.json(); render(data);
   } catch (e) { document.getElementById("status").textContent = "Couldn't load scores, retrying…"; }
 }
