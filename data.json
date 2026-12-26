@@ -12,6 +12,114 @@
  "locked": true,
  "teams": [
   {
+   "name": "Mark Weinstein",
+   "score": 4.6,
+   "players": [
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Ethan Wyttenbach",
+     "country": "united-states",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "USA"
+    },
+    {
+     "name": "Goalies (Sweden)",
+     "country": "sweden",
+     "pos": "G",
+     "score": -0.9,
+     "line": "6 saves / 7 shots",
+     "abbr": "SWE"
+    },
+    {
+     "name": "Matias Vanhanen",
+     "country": "finland",
+     "score": 1.0,
+     "line": "0 G, 1 A in 1 GP",
+     "pos": "F",
+     "abbr": "FIN"
+    },
+    {
+     "name": "Vladimir Dravecky",
+     "country": "czechia",
+     "score": 3.0,
+     "line": "0 G, 2 A in 1 GP",
+     "pos": "D",
+     "abbr": "CZE"
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "SUI"
+    },
+    {
+     "name": "Carlos Händel",
+     "country": "germany",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Mikkel Eriksen",
+     "country": "norway",
+     "score": 1.5,
+     "line": "1 G, 0 A in 1 GP",
+     "pos": "F",
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "HC Davos",
+     "score": null,
+     "abbr": ""
+    }
+   ],
+   "rank": 1
+  },
+  {
    "name": "Dom Fischer",
    "score": 4.5,
    "players": [
@@ -117,11 +225,11 @@
      "abbr": ""
     }
    ],
-   "rank": 1
+   "rank": 2
   },
   {
-   "name": "Mark Weinstein",
-   "score": 4.3,
+   "name": "Joey Verkerke",
+   "score": 3.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -132,7 +240,7 @@
      "abbr": "CAN"
     },
     {
-     "name": "Ethan Wyttenbach",
+     "name": "Chase Reid",
      "country": "united-states",
      "score": null,
      "line": "no games yet",
@@ -143,24 +251,24 @@
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -1.2,
-     "line": "5 saves / 6 shots",
+     "score": -0.9,
+     "line": "6 saves / 7 shots",
      "abbr": "SWE"
     },
     {
-     "name": "Matias Vanhanen",
+     "name": "Lasse Boelius",
      "country": "finland",
-     "score": 1.0,
+     "score": 1.5,
      "line": "0 G, 1 A in 1 GP",
-     "pos": "F",
+     "pos": "D",
      "abbr": "FIN"
     },
     {
-     "name": "Vladimir Dravecky",
+     "name": "Adam Benák",
      "country": "czechia",
-     "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
-     "pos": "D",
+     "score": 1.5,
+     "line": "1 G, 0 A in 1 GP",
+     "pos": "F",
      "abbr": "CZE"
     },
     {
@@ -172,7 +280,7 @@
      "abbr": "SUI"
     },
     {
-     "name": "Carlos Händel",
+     "name": "David Lewandowski",
      "country": "germany",
      "score": null,
      "line": "no games yet",
@@ -196,7 +304,7 @@
      "abbr": "LAT"
     },
     {
-     "name": "Mikkel Eriksen",
+     "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
      "line": "1 G, 0 A in 1 GP",
@@ -206,7 +314,7 @@
     {
      "name": "Podium prediction",
      "pos": "",
-     "line": "G: Canada / S: United States / B: Sweden",
+     "line": "G: Canada / S: Czechia / B: Sweden",
      "score": null,
      "abbr": ""
     },
@@ -220,12 +328,12 @@
     {
      "name": "Spengler Cup pick",
      "pos": "",
-     "line": "HC Davos",
+     "line": "Frölunda HC",
      "score": null,
      "abbr": ""
     }
    ],
-   "rank": 2
+   "rank": 3
   },
   {
    "name": "Hassaan Inayatali",
@@ -315,114 +423,6 @@
      "name": "Podium prediction",
      "pos": "",
      "line": "G: Canada / S: United States / B: Sweden",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Landon DuPont",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "Frölunda HC",
-     "score": null,
-     "abbr": ""
-    }
-   ],
-   "rank": 3
-  },
-  {
-   "name": "Joey Verkerke",
-   "score": 3.3,
-   "players": [
-    {
-     "name": "Landon DuPont",
-     "country": "canada",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Chase Reid",
-     "country": "united-states",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "USA"
-    },
-    {
-     "name": "Goalies (Sweden)",
-     "country": "sweden",
-     "pos": "G",
-     "score": -1.2,
-     "line": "5 saves / 6 shots",
-     "abbr": "SWE"
-    },
-    {
-     "name": "Lasse Boelius",
-     "country": "finland",
-     "score": 1.5,
-     "line": "0 G, 1 A in 1 GP",
-     "pos": "D",
-     "abbr": "FIN"
-    },
-    {
-     "name": "Adam Benák",
-     "country": "czechia",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "abbr": "CZE"
-    },
-    {
-     "name": "Jonah Neuenschwander",
-     "country": "switzerland",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "SUI"
-    },
-    {
-     "name": "David Lewandowski",
-     "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Rudolfs Berzkalns",
-     "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Tinus Luc Koblar",
-     "country": "norway",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: Canada / S: Czechia / B: Sweden",
      "score": null,
      "abbr": ""
     },
@@ -1092,5 +1092,5 @@
    "rank": 10
   }
  ],
- "updated": "2026-12-26T21:03:40+00:00"
+ "updated": "2026-12-26T21:06:54+00:00"
 }
