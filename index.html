@@ -31,9 +31,8 @@
 <div id="pre" hidden></div>
 <p><button id="expand" hidden>Show all rosters</button></p>
 <table id="board"><thead><tr><th class="n">#</th><th>Team</th><th class="n">Points</th></tr></thead><tbody></tbody></table>
-<p class="muted" id="notes"></p>
 <p class="muted" id="status">Loading…</p>
-<details><summary>Scoring</summary><ul id="rules"></ul></details>
+<details><summary>Scoring</summary><ul id="rules"></ul><div id="notes"></div></details>
 <script>
 const open = new Set();
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -62,7 +61,8 @@ function render(d) {
     return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}${t.note ? "*" : ""}${live ? ` <span class="live">● ${live} playing now</span>` : ""}</td><td class="n">${t.score}</td></tr>` +
       (allOpen || open.has(t.name) ? `<tr class="detail"><td colspan="3"><table>${rows}</table></td></tr>` : "");
   }).join("");
-  document.getElementById("notes").innerHTML = d.teams.filter(t => t.note).map(t => `* ${esc(t.name)}: ${esc(t.note)}`).join("<br>");
+  const notes = d.teams.filter(t => t.note).map(t => `<p>* ${esc(t.name)}: ${esc(t.note)}</p>`).join("");
+  document.getElementById("notes").innerHTML = notes && `<b>NOTE</b>${notes}`;
   document.getElementById("status").textContent = d.updated
     ? "Scores last changed " + new Date(d.updated).toLocaleString() + " · refreshes automatically"
     : "Waiting for the first games · refreshes automatically";
