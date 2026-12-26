@@ -69,10 +69,10 @@ def fetch_live():
         if game["statusID"] == 1:  # not started
             continue
         final = game["statusID"] == 4
-        box = get(BOXSCORE.format(game["eventId"]), lang="en")
+        # Live games are only filed under globalId; the eventId works once TSN archives the game.
+        box = get(BOXSCORE.format(game["globalId"]), lang="en") or get(BOXSCORE.format(game["eventId"]), lang="en")
         if not box:
-            if final:
-                raise RuntimeError(f"no box score for finished game {game['eventId']}")
+            print(f"no box score yet for game {game['eventId']}")
             continue
         for side in ("top", "bottom"):
             country = box[side]["competitor"]["seoIdentifier"]
@@ -82,7 +82,8 @@ def fetch_live():
                 for k in ("goals", "assists"):
                     t[k] += int(p["stats"].get(k) or 0)
                 t["gamesPlayed"] += 1
-            played = [p for p in (cats.get("goaltender") or {}).get("playersList", []) if (p["stats"].get("timeOnIce") or "0:00").strip("0:")]
+            # Ice time stays 0 until a game ends, so shots faced also counts as having played.
+            played = [p for p in (cats.get("goaltender") or {}).get("playersList", []) if int(p["stats"].get("shotsAgainst") or 0) or (p["stats"].get("timeOnIce") or "").strip("0:")]
             for p in played:
                 t = total(goalies, p["player"], country)
                 for k in ("shotsAgainst", "saves", "goalsAgainst"):
