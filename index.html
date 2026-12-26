@@ -50,7 +50,7 @@ function render(d) {
   expand.textContent = allOpen ? "Hide rosters" : "Show all rosters";
   const tb = document.querySelector("#board tbody");
   tb.innerHTML = d.teams.map(t => {
-    const rows = t.players.map(p => `<tr><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span></td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("");
+    const rows = t.players.map(p => `<tr><td class="muted">${esc(p.abbr || "")}</td><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span></td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("");
     return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}</td><td class="n">${t.score}</td></tr>` +
       (allOpen || open.has(t.name) ? `<tr class="detail"><td colspan="3"><table>${rows}</table></td></tr>` : "");
   }).join("");

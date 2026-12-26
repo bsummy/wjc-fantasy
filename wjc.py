@@ -28,6 +28,12 @@ LOCK = datetime.fromisoformat(os.environ.get("WJC_LOCK", "2026-12-26T18:00:00+00
 # Secret: published-to-web CSV of the form's response sheet (GitHub Actions secret, never committed).
 RESPONSES_CSV_URL = os.environ.get("RESPONSES_CSV_URL", "")
 
+# Display order and abbreviations for rosters.
+COUNTRIES = {
+    "canada": "CAN", "united-states": "USA", "sweden": "SWE", "finland": "FIN", "czechia": "CZE",
+    "switzerland": "SUI", "germany": "GER", "slovakia": "SVK", "latvia": "LAT", "norway": "NOR",
+}
+
 TRANSLIT = str.maketrans({"ø": "o", "æ": "ae", "å": "a", "ł": "l", "ß": "ss", "đ": "d", "ð": "d", "þ": "th"})
 
 
@@ -201,7 +207,11 @@ def build(teams, preds, medals):
             known = bool(medals and medals.get("spengler"))
             hit = known and clean(medals["spengler"]) == clean(pred["spengler"])
             players.append({"name": "Spengler Cup pick", "pos": "", "line": pred["spengler"], "score": (SPENGLER_BONUS if hit else 0) if known else None})
-        players.sort(key=lambda p: (p["score"] is not None, p["score"] or 0), reverse=True)
+        # Same country order for every team; bonus picks have no country and go last.
+        order = list(COUNTRIES)
+        players.sort(key=lambda p: order.index(p["country"]) if p.get("country") in COUNTRIES else len(order))
+        for p in players:
+            p["abbr"] = COUNTRIES.get(p.get("country"), "")
         out.append({"name": t["name"], "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
     out.sort(key=lambda t: t["score"], reverse=True)
     for i, t in enumerate(out):
