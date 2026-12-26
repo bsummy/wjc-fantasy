@@ -135,7 +135,7 @@ def build(teams, preds, medals):
             hit = known and clean(medals["spengler"]) == clean(pred["spengler"])
             players.append({"name": "Spengler Cup pick", "pos": "", "line": pred["spengler"], "score": (SPENGLER_BONUS if hit else 0) if known else None})
         players.sort(key=lambda p: (p["score"] is not None, p["score"] or 0), reverse=True)
-        out.append({"name": t["name"].replace("-", " ").title(), "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
+        out.append({"name": t["name"], "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
     out.sort(key=lambda t: t["score"], reverse=True)
     for i, t in enumerate(out):
         t["rank"] = i + 1
@@ -161,7 +161,7 @@ if __name__ == "__main__":
             tmp = tempfile.mkdtemp()
             import_form.write_submissions(responses, tmp)
             SUBMISSIONS_DIR = tmp
-    if locked or responses is None:
+    if locked:
         teams = load_submissions()
         skaters, goalies = fetch("skater"), fetch("goaltender")
         apply_scores(teams, skaters, goalies)
