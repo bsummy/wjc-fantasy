@@ -1,0 +1,11 @@
+firstName,lastName,country,is_goalie
+Max,Westergård,finland,false
+Václav,Nestrašil,czechia,false
+Jonah,Neuenschwander,switzerland,false
+David,Lewandowski,germany,false
+Tinus,Luc Koblar,norway,false
+Daxon,Rudolph,canada,false
+Axel,Elofsson,sweden,false
+Adam,Goljer,slovakia,false
+Krisjanis,Sarts,latvia,false
+null,null,czechia,true
