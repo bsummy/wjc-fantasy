@@ -28,6 +28,11 @@ LOCK = datetime.fromisoformat(os.environ.get("WJC_LOCK", "2026-12-26T18:00:00+00
 # Secret: published-to-web CSV of the form's response sheet (GitHub Actions secret, never committed).
 RESPONSES_CSV_URL = os.environ.get("RESPONSES_CSV_URL", "")
 
+# Games that don't count for a team (TSN eventIds), with the footnote shown on the site.
+DOCKED = {
+    "Chris McCorkle": {"games": {314045}, "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team."},
+}
+
 # Display order and abbreviations for rosters.
 COUNTRIES = {
     "canada": "CAN", "united-states": "USA", "sweden": "SWE", "finland": "FIN", "czechia": "CZE",
@@ -54,9 +59,9 @@ def fetch(kind):
     return [p["stats"] for p in get(SEASON_STATS + kind, type="json", seasonType="regularSeason", season=SEASON)]
 
 
-def fetch_live():
-    """Add up every game's live box score into (skaters, goalies), using the same field names as the season totals."""
-    skaters, goalies = {}, {}
+def fetch_games():
+    """Every game that has started, as (game, live box score) pairs."""
+    started = []
     games = [g for day in get(SCHEDULE, type="json", season=SEASON) for g in find_games(day)]
     # The schedule leaves out the relegation game; its id sits in a gap in the otherwise consecutive ids.
     ids = {g["eventId"] for g in games}
@@ -68,12 +73,20 @@ def fetch_live():
     for game in games:
         if game["statusID"] == 1:  # not started
             continue
-        final = game["statusID"] == 4
         # Live games are only filed under globalId; the eventId works once TSN archives the game.
         box = get(BOXSCORE.format(game["globalId"]), lang="en") or get(BOXSCORE.format(game["eventId"]), lang="en")
         if not box:
             print(f"no box score yet for game {game['eventId']}")
             continue
+        started.append((game, box))
+    return started
+
+
+def add_up(games):
+    """Sum box scores into (skaters, goalies), using the same field names as the season totals."""
+    skaters, goalies = {}, {}
+    for game, box in games:
+        final = game["statusID"] == 4
         for side in ("top", "bottom"):
             country = box[side]["competitor"]["seoIdentifier"]
             cats = box[side].get("playerStatsCategory") or {}
@@ -217,7 +230,7 @@ def build(teams, preds, medals):
         players.sort(key=lambda p: order.index(p["country"]) if p.get("country") in COUNTRIES else len(order))
         for p in players:
             p["abbr"] = COUNTRIES.get(p.get("country"), "")
-        out.append({"name": t["name"], "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
+        out.append({"name": t["name"], "note": DOCKED.get(t["name"], {}).get("note", ""), "score": round(sum(p["score"] or 0 for p in players), 2), "players": players})
     out.sort(key=lambda t: t["score"], reverse=True)
     for i, t in enumerate(out):
         t["rank"] = i + 1
@@ -245,8 +258,12 @@ if __name__ == "__main__":
             SUBMISSIONS_DIR = tmp
     if locked:
         teams = load_submissions()
-        skaters, goalies = fetch_live()
-        apply_scores(teams, skaters, goalies)
+        games = fetch_games()
+        skaters, goalies = add_up(games)
+        apply_scores([t for t in teams if t["name"] not in DOCKED], skaters, goalies)
+        for t in teams:
+            if t["name"] in DOCKED:
+                apply_scores([t], *add_up([g for g in games if g[0]["eventId"] not in DOCKED[t["name"]]["games"]]))
         for t in teams:
             for p in t["skaters"].values():
                 if p["score"] is None and skaters:
