@@ -17,11 +17,12 @@
   tr.detail td { background: #fafafa; padding: 0 0 8px 24px; border: 0; }
   tr.detail table td { border-bottom: 1px solid #eee; font-size: 14px; }
   .muted { color: #777; font-size: 13px; }
+  .live { color: #c8102e; font-size: 12px; font-weight: 600; white-space: nowrap; }
   details { margin-top: 24px; }
   @media (prefers-color-scheme: dark) {
     body { background: #181818; color: #e6e6e6; }
     th, td { border-color: #333; } tr.team:hover { background: #242424; } tr.detail td { background: #1f1f1f; }
-    .muted { color: #999; }
+    .muted { color: #999; } .live { color: #ff6b6b; }
   }
 </style>
 </head>
@@ -55,8 +56,9 @@ function render(d) {
   expand.textContent = allOpen ? "Hide rosters" : "Show all rosters";
   const tb = document.querySelector("#board tbody");
   tb.innerHTML = d.teams.map(t => {
-    const rows = t.players.map(p => `<tr><td class="muted">${esc(p.abbr || "")}</td><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span></td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("");
-    return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}</td><td class="n">${t.score}</td></tr>` +
+    const rows = t.players.map(p => `<tr><td class="muted">${esc(p.abbr || "")}</td><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span>${p.live ? ' <span class="live">● Live</span>' : ""}</td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("");
+    const live = t.players.filter(p => p.live).length;
+    return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}${live ? ` <span class="live">● ${live} playing now</span>` : ""}</td><td class="n">${t.score}</td></tr>` +
       (allOpen || open.has(t.name) ? `<tr class="detail"><td colspan="3"><table>${rows}</table></td></tr>` : "");
   }).join("");
   document.getElementById("status").textContent = d.updated

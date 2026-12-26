@@ -82,6 +82,7 @@ def fetch_live():
                 for k in ("goals", "assists"):
                     t[k] += int(p["stats"].get(k) or 0)
                 t["gamesPlayed"] += 1
+                t["live"] = t["live"] or not final  # in the lineup of a game being played now
             # Ice time stays 0 until a game ends, so shots faced also counts as having played.
             played = [p for p in (cats.get("goaltender") or {}).get("playersList", []) if int(p["stats"].get("shotsAgainst") or 0) or (p["stats"].get("timeOnIce") or "").strip("0:")]
             for p in played:
@@ -112,7 +113,7 @@ def total(totals, player, country):
     return totals.setdefault(player["playerId"], {
         "firstName": player["firstName"] or "", "lastName": player["lastName"] or "", "position": player["positionShort"],
         "competitor-seo-identifier": country, "gamesPlayed": 0, "goals": 0, "assists": 0,
-        "shotsAgainst": 0, "saves": 0, "goalsAgainst": 0, "shutouts": 0,
+        "shotsAgainst": 0, "saves": 0, "goalsAgainst": 0, "shutouts": 0, "live": False,
     })
 
 
@@ -138,6 +139,7 @@ def load_submissions():
                     "score": None,
                     "line": "no games yet",
                     "pos": None,
+                    "live": False,
                 }
         teams.append(team)
     return teams
@@ -174,6 +176,7 @@ def apply_scores(teams, skaters, goalies):
                 continue
             p["score"], p["pos"] = score_skater(s)
             p["score"] = round(p["score"], 2)
+            p["live"] = s["live"]
             p["line"] = f"{s.get('goals') or 0} G, {s.get('assists') or 0} A in {s.get('gamesPlayed') or 0} GP"
 
         c = team["goalie_country"]
@@ -187,6 +190,7 @@ def apply_scores(teams, skaters, goalies):
                 "pos": "G",
                 "score": round(sum(score_goalie(g) for g in gs), 2) if gs else None,
                 "line": f"{int(saves)} saves / {int(shots)} shots" if gs else "no games yet",
+                "live": any(s["live"] for s in skaters if s["competitor-seo-identifier"] == c),
             }
 
 
