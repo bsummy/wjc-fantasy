@@ -1,0 +1,11 @@
+firstName,lastName,country,is_goalie
+Caleb,Malhotra,canada,false
+Oscar,Hemming,finland,false
+Rudolfs,Berzkalns,latvia,false
+Adam,Nemec,slovakia,false
+Jonah,Neuenschwander,switzerland,false
+Carlos,Händel,germany,false
+Nils,Sunde,norway,false
+Sascha,Boumedienne,sweden,false
+Chase,Reid,united-states,false
+null,null,czechia,true

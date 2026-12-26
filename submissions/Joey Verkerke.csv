@@ -1,0 +1,11 @@
+firstName,lastName,country,is_goalie
+Adam,Benák,czechia,false
+David,Lewandowski,germany,false
+Rudolfs,Berzkalns,latvia,false
+Tinus,Luc Koblar,norway,false
+Jonah,Neuenschwander,switzerland,false
+Landon,DuPont,canada,false
+Lasse,Boelius,finland,false
+Luka,Radivojevič,slovakia,false
+Chase,Reid,united-states,false
+null,null,sweden,true

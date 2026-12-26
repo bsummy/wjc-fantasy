@@ -1,0 +1,11 @@
+firstName,lastName,country,is_goalie
+Cole,Reschny,canada,false
+Václav,Nestrašil,czechia,false
+David,Lewandowski,germany,false
+Tinus,Luc Koblar,norway,false
+Milton,Gästrin,sweden,false
+Lasse,Boelius,finland,false
+Rolands,Naglis,latvia,false
+Luka,Radivojevič,slovakia,false
+Tommy,Bleyl,united-states,false
+null,null,switzerland,true

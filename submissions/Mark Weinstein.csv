@@ -1,0 +1,11 @@
+firstName,lastName,country,is_goalie
+Matias,Vanhanen,finland,false
+Rudolfs,Berzkalns,latvia,false
+Mikkel,Eriksen,norway,false
+Jonah,Neuenschwander,switzerland,false
+Ethan,Wyttenbach,united-states,false
+Landon,DuPont,canada,false
+Vladimir,Dravecky,czechia,false
+Carlos,Händel,germany,false
+Luka,Radivojevič,slovakia,false
+null,null,sweden,true

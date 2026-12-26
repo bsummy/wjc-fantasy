@@ -9,7 +9,958 @@
   "Spengler Cup winner pick: +5"
  ],
  "lock": "2026-12-26T18:00:00+00:00",
- "locked": false,
- "teams": [],
- "updated": "2026-12-21T16:17:44+00:00"
+ "locked": true,
+ "teams": [
+  {
+   "name": "Beckett Hinchsliff",
+   "score": 0,
+   "players": [
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Max Westergård",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Niklas Aaram-Olsen",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Theo Stockselius",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Lars Steiner",
+     "country": "switzerland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Carlos Händel",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Latvia)",
+     "country": "latvia",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: United States / S: Sweden / B: Canada",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Chase Reid",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Bennett Summy",
+   "score": 0,
+   "players": [
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Tinus Luc Koblar",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Eddie Genborg",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Czechia)",
+     "country": "czechia",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "name": "David Radke",
+   "score": 0,
+   "players": [
+    {
+     "name": "Adam Novotný",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Oscar Hemming",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Tinus Luc Koblar",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Daxon Rudolph",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Latvia)",
+     "country": "latvia",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: Czechia / B: Finland",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Daxon Rudolph",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "U.S. Collegiate Selects",
+     "score": null
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "name": "Dom Fischer",
+   "score": 0,
+   "players": [
+    {
+     "name": "Cole Reschny",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Václav Nestrašil",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Tinus Luc Koblar",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Milton Gästrin",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Rolands Naglis",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Tommy Bleyl",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: United States / S: Canada / B: Sweden",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Cole Reschny",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "SCL Tigers",
+     "score": null
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Hassaan Inayatali",
+   "score": 0,
+   "players": [
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Matias Vanhanen",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Niklas Aaram-Olsen",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Jack Fischer",
+   "score": 0,
+   "players": [
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Tobias Krestan",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Daniels Serkins",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Linus Loob Trygg",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Wyatt Cullen",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Jack Ivankovic",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "U.S. Collegiate Selects",
+     "score": null
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Joey Verkerke",
+   "score": 0,
+   "players": [
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Tinus Luc Koblar",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Sweden)",
+     "country": "sweden",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: Czechia / B: Sweden",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Mark Weinstein",
+   "score": 0,
+   "players": [
+    {
+     "name": "Matias Vanhanen",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Mikkel Eriksen",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Ethan Wyttenbach",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Vladimir Dravecky",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Carlos Händel",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Sweden)",
+     "country": "sweden",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "HC Davos",
+     "score": null
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "name": "Neil Pierre-Louis",
+   "score": 0,
+   "players": [
+    {
+     "name": "Caleb Malhotra",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Oscar Hemming",
+     "country": "finland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Adam Nemec",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Carlos Händel",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Nils Sunde",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Czechia)",
+     "country": "czechia",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Caleb Malhotra",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "U.S. Collegiate Selects",
+     "score": null
+    }
+   ],
+   "rank": 9
+  },
+  {
+   "name": "Paul Fischer",
+   "score": 0,
+   "players": [
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Linus Loob Trygg",
+     "country": "norway",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Eric Nilson",
+     "country": "sweden",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Lars Steiner",
+     "country": "switzerland",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Daxon Rudolph",
+     "country": "canada",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Carlos Händel",
+     "country": "germany",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": null,
+     "line": "not found yet",
+     "pos": null
+    },
+    {
+     "name": "Goalies (Finland)",
+     "country": "finland",
+     "pos": "G",
+     "score": null,
+     "line": "not found yet"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Czechia",
+     "score": null
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Jack Ivankovic",
+     "score": null
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null
+    }
+   ],
+   "rank": 10
+  }
+ ],
+ "updated": "2026-12-26T18:00:47+00:00"
 }
