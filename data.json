@@ -14,7 +14,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 22.5,
+   "score": 19.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -92,8 +92,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 6.0,
-     "line": "38 saves / 40 shots",
+     "score": 3.3,
+     "line": "38 saves / 41 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -133,7 +133,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 22.5,
+   "score": 19.8,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -211,8 +211,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 6.0,
-     "line": "38 saves / 40 shots",
+     "score": 3.3,
+     "line": "38 saves / 41 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T20:12:09+00:00"
+ "updated": "2026-12-27T20:17:13+00:00"
 }
