@@ -14,7 +14,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 26.4,
+   "score": 28.4,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -37,8 +37,8 @@
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
-     "score": 4.5,
-     "line": "0 G, 3 A in 2 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "SWE"
@@ -252,7 +252,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 17.4,
+   "score": 19.4,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -275,8 +275,8 @@
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
-     "score": 4.5,
-     "line": "0 G, 3 A in 2 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "SWE"
@@ -490,7 +490,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 14.0,
+   "score": 15.0,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -513,8 +513,8 @@
     {
      "name": "Eric Nilson",
      "country": "sweden",
-     "score": 1.0,
-     "line": "0 G, 1 A in 2 GP",
+     "score": 2.0,
+     "line": "0 G, 2 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "SWE"
@@ -609,7 +609,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 11.2,
+   "score": 13.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -632,8 +632,8 @@
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
-     "score": 4.5,
-     "line": "0 G, 3 A in 2 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "SWE"
@@ -1085,7 +1085,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 2.7,
+   "score": 4.7,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1108,8 +1108,8 @@
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
-     "score": 4.5,
-     "line": "0 G, 3 A in 2 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "SWE"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T22:49:22+00:00"
+ "updated": "2026-12-27T22:54:28+00:00"
 }
