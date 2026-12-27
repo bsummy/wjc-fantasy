@@ -65,9 +65,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -101,9 +101,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -184,9 +184,9 @@
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -220,9 +220,9 @@
      "name": "Niklas Aaram-Olsen",
      "country": "norway",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -303,9 +303,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -339,9 +339,9 @@
      "name": "Nils Sunde",
      "country": "norway",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -422,9 +422,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -458,9 +458,9 @@
      "name": "Mikkel Eriksen",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -541,9 +541,9 @@
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -577,9 +577,9 @@
      "name": "Linus Loob Trygg",
      "country": "norway",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -662,7 +662,7 @@
      "pos": "G",
      "score": -9.3,
      "line": "32 saves / 39 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -696,9 +696,9 @@
      "name": "Niklas Aaram-Olsen",
      "country": "norway",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -779,9 +779,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -815,9 +815,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -898,9 +898,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -934,9 +934,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -1017,9 +1017,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1052,10 +1052,10 @@
     {
      "name": "Tinus Luc Koblar",
      "country": "norway",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -1138,7 +1138,7 @@
      "pos": "G",
      "score": -9.3,
      "line": "32 saves / 39 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1172,9 +1172,9 @@
      "name": "Linus Loob Trygg",
      "country": "norway",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -1257,7 +1257,7 @@
      "pos": "G",
      "score": -9.3,
      "line": "32 saves / 39 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1291,9 +1291,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T23:09:36+00:00"
+ "updated": "2026-12-27T23:14:39+00:00"
 }
