@@ -38,9 +38,9 @@
      "name": "Theo Stockselius",
      "country": "sweden",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -82,10 +82,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -157,9 +157,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -201,10 +201,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -278,7 +278,7 @@
      "pos": "G",
      "score": -6.6,
      "line": "23 saves / 28 shots",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -320,10 +320,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -395,9 +395,9 @@
      "name": "Eric Nilson",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -439,10 +439,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -514,9 +514,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -558,10 +558,10 @@
     {
      "name": "Adam Nemec",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -633,9 +633,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -677,10 +677,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -752,9 +752,9 @@
      "name": "Eddie Genborg",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -796,10 +796,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -873,7 +873,7 @@
      "pos": "G",
      "score": -6.6,
      "line": "23 saves / 28 shots",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -915,10 +915,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -989,10 +989,10 @@
     {
      "name": "Axel Elofsson",
      "country": "sweden",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1034,10 +1034,10 @@
     {
      "name": "Adam Goljer",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -1109,9 +1109,9 @@
      "name": "Milton Gästrin",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1153,10 +1153,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -1228,9 +1228,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1272,10 +1272,10 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T20:37:25+00:00"
+ "updated": "2026-12-27T20:42:27+00:00"
 }
