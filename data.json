@@ -1083,6 +1083,125 @@
    "rank": 9
   },
   {
+   "name": "Dom Fischer",
+   "note": "",
+   "score": -3.8,
+   "players": [
+    {
+     "name": "Cole Reschny",
+     "country": "canada",
+     "score": 1.0,
+     "line": "0 G, 1 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Tommy Bleyl",
+     "country": "united-states",
+     "score": 1.5,
+     "line": "0 G, 1 A in 1 GP",
+     "pos": "D",
+     "live": true,
+     "abbr": "USA"
+    },
+    {
+     "name": "Milton Gästrin",
+     "country": "sweden",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Václav Nestrašil",
+     "country": "czechia",
+     "score": 1.5,
+     "line": "1 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": -9.3,
+     "line": "32 saves / 39 shots",
+     "live": false,
+     "abbr": "SUI"
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "live": false,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "live": false,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Rolands Naglis",
+     "country": "latvia",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "live": false,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Tinus Luc Koblar",
+     "country": "norway",
+     "score": 1.5,
+     "line": "1 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: United States / S: Canada / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Cole Reschny",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "SCL Tigers",
+     "score": null,
+     "abbr": ""
+    }
+   ],
+   "rank": 10
+  },
+  {
    "name": "Jack Fischer",
    "note": "",
    "score": -4.3,
@@ -1199,127 +1318,8 @@
      "abbr": ""
     }
    ],
-   "rank": 10
-  },
-  {
-   "name": "Dom Fischer",
-   "note": "",
-   "score": -5.3,
-   "players": [
-    {
-     "name": "Cole Reschny",
-     "country": "canada",
-     "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Tommy Bleyl",
-     "country": "united-states",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "D",
-     "live": true,
-     "abbr": "USA"
-    },
-    {
-     "name": "Milton Gästrin",
-     "country": "sweden",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Lasse Boelius",
-     "country": "finland",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Václav Nestrašil",
-     "country": "czechia",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Goalies (Switzerland)",
-     "country": "switzerland",
-     "pos": "G",
-     "score": -9.3,
-     "line": "32 saves / 39 shots",
-     "live": false,
-     "abbr": "SUI"
-    },
-    {
-     "name": "David Lewandowski",
-     "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Rolands Naglis",
-     "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Tinus Luc Koblar",
-     "country": "norway",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: United States / S: Canada / B: Sweden",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Cole Reschny",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "SCL Tigers",
-     "score": null,
-     "abbr": ""
-    }
-   ],
    "rank": 11
   }
  ],
- "updated": "2026-12-27T01:48:12+00:00"
+ "updated": "2026-12-27T01:58:18+00:00"
 }
