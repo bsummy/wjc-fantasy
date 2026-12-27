@@ -14,7 +14,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 19.2,
+   "score": 18.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -92,8 +92,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 2.7,
-     "line": "18 saves / 19 shots",
+     "score": 2.4,
+     "line": "17 saves / 18 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -133,7 +133,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 19.2,
+   "score": 18.9,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -211,8 +211,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 2.7,
-     "line": "18 saves / 19 shots",
+     "score": 2.4,
+     "line": "17 saves / 18 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -490,7 +490,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 12.9,
+   "score": 12.6,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -532,8 +532,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -2.1,
-     "line": "20 saves / 23 shots",
+     "score": -2.4,
+     "line": "19 saves / 22 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -609,7 +609,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 7.9,
+   "score": 7.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -651,8 +651,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -2.1,
-     "line": "20 saves / 23 shots",
+     "score": -2.4,
+     "line": "19 saves / 22 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T18:40:28+00:00"
+ "updated": "2026-12-27T18:45:32+00:00"
 }
