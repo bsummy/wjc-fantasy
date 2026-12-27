@@ -133,7 +133,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 21.9,
+   "score": 22.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -156,8 +156,8 @@
     {
      "name": "Theo Stockselius",
      "country": "sweden",
-     "score": 1.0,
-     "line": "0 G, 1 A in 2 GP",
+     "score": 2.0,
+     "line": "0 G, 2 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "SWE"
@@ -728,7 +728,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 9.4,
+   "score": 10.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -751,8 +751,8 @@
     {
      "name": "Eddie Genborg",
      "country": "sweden",
-     "score": 3.0,
-     "line": "2 G, 0 A in 2 GP",
+     "score": 4.5,
+     "line": "3 G, 0 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "SWE"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T22:48:37+00:00"
+ "updated": "2026-12-27T22:49:22+00:00"
 }
