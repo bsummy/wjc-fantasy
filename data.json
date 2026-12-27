@@ -31,7 +31,7 @@
      "score": 5.0,
      "line": "2 G, 2 A in 1 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -76,7 +76,7 @@
      "score": 3.0,
      "line": "0 G, 2 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -150,7 +150,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -195,7 +195,7 @@
      "score": 3.0,
      "line": "0 G, 2 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -269,7 +269,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -388,7 +388,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -433,7 +433,7 @@
      "score": 3.0,
      "line": "0 G, 2 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -507,7 +507,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -552,7 +552,7 @@
      "score": 3.0,
      "line": "0 G, 2 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -626,7 +626,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -745,7 +745,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -864,7 +864,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -983,7 +983,7 @@
      "pos": "G",
      "score": -2.1,
      "line": "20 saves / 23 shots",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -1102,7 +1102,7 @@
      "score": 3.0,
      "line": "0 G, 2 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -1221,7 +1221,7 @@
      "score": 1.5,
      "line": "1 G, 0 A in 1 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -1266,7 +1266,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T04:09:42+00:00"
+ "updated": "2026-12-27T04:19:47+00:00"
 }
