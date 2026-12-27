@@ -56,9 +56,9 @@
      "name": "Vladimir Dravecky",
      "country": "czechia",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -91,10 +91,10 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -133,7 +133,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 15.5,
+   "score": 16.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -175,9 +175,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -211,9 +211,9 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": null,
-     "line": "no games yet",
-     "live": false,
+     "score": 0.6,
+     "line": "2 saves / 2 shots",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -252,7 +252,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 15.5,
+   "score": 16.1,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -294,9 +294,9 @@
      "name": "Adam Novotný",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -330,9 +330,9 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": null,
-     "line": "no games yet",
-     "live": false,
+     "score": 0.6,
+     "line": "2 saves / 2 shots",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -415,7 +415,7 @@
      "pos": "G",
      "score": -2.7,
      "line": "18 saves / 21 shots",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -448,10 +448,10 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -532,9 +532,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -567,10 +567,10 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -653,7 +653,7 @@
      "pos": "G",
      "score": -2.7,
      "line": "18 saves / 21 shots",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -686,10 +686,10 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -770,9 +770,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -805,10 +805,10 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -889,9 +889,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -924,10 +924,10 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1007,10 +1007,10 @@
     {
      "name": "Václav Nestrašil",
      "country": "czechia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1043,10 +1043,10 @@
     {
      "name": "Krisjanis Sarts",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1127,9 +1127,9 @@
      "name": "Václav Nestrašil",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1162,10 +1162,10 @@
     {
      "name": "Rolands Naglis",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1246,9 +1246,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1281,10 +1281,10 @@
     {
      "name": "Daniels Serkins",
      "country": "latvia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T04:19:47+00:00"
+ "updated": "2026-12-27T18:15:13+00:00"
 }
