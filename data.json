@@ -40,7 +40,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 2 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -85,7 +85,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -159,7 +159,7 @@
      "score": 2.0,
      "line": "0 G, 2 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -204,7 +204,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -278,7 +278,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 2 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -323,7 +323,7 @@
      "score": 1.5,
      "line": "1 G, 0 A in 1 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -371,7 +371,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 17.0,
+   "score": 17.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -395,9 +395,9 @@
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -6.0,
-     "line": "43 saves / 50 shots",
-     "live": true,
+     "score": -5.7,
+     "line": "44 saves / 51 shots",
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -442,7 +442,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -516,7 +516,7 @@
      "score": 2.0,
      "line": "0 G, 2 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -561,7 +561,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -635,7 +635,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 2 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -680,7 +680,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -754,7 +754,7 @@
      "score": 4.5,
      "line": "3 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -799,7 +799,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -847,7 +847,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 6.5,
+   "score": 6.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -871,9 +871,9 @@
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -6.0,
-     "line": "43 saves / 50 shots",
-     "live": true,
+     "score": -5.7,
+     "line": "44 saves / 51 shots",
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -918,7 +918,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -992,7 +992,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -1037,7 +1037,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -1111,7 +1111,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 2 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -1156,7 +1156,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -1230,7 +1230,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -1275,7 +1275,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T22:54:28+00:00"
+ "updated": "2026-12-27T23:09:36+00:00"
 }
