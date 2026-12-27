@@ -14,7 +14,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 14.0,
+   "score": 12.0,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -28,8 +28,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 2.0,
-     "line": "1 G, 0 A in 1 GP",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -129,125 +129,6 @@
     }
    ],
    "rank": 1
-  },
-  {
-   "name": "Beckett Hinchsliff",
-   "note": "",
-   "score": 11.0,
-   "players": [
-    {
-     "name": "Landon DuPont",
-     "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Chase Reid",
-     "country": "united-states",
-     "score": 2.0,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "D",
-     "live": true,
-     "abbr": "USA"
-    },
-    {
-     "name": "Theo Stockselius",
-     "country": "sweden",
-     "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Max Westergård",
-     "country": "finland",
-     "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Adam Benák",
-     "country": "czechia",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Lars Steiner",
-     "country": "switzerland",
-     "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SUI"
-    },
-    {
-     "name": "Carlos Händel",
-     "country": "germany",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "D",
-     "live": true,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Goalies (Latvia)",
-     "country": "latvia",
-     "pos": "G",
-     "score": null,
-     "line": "no games yet",
-     "live": false,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Niklas Aaram-Olsen",
-     "country": "norway",
-     "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: United States / S: Sweden / B: Canada",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Chase Reid",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "Frölunda HC",
-     "score": null,
-     "abbr": ""
-    }
-   ],
-   "rank": 2
   },
   {
    "name": "Mark Weinstein",
@@ -366,12 +247,131 @@
      "abbr": ""
     }
    ],
+   "rank": 2
+  },
+  {
+   "name": "Beckett Hinchsliff",
+   "note": "",
+   "score": 9.0,
+   "players": [
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": 3.5,
+     "line": "1 G, 1 A in 1 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
+     "abbr": "USA"
+    },
+    {
+     "name": "Theo Stockselius",
+     "country": "sweden",
+     "score": 1.0,
+     "line": "0 G, 1 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Max Westergård",
+     "country": "finland",
+     "score": 1.0,
+     "line": "0 G, 1 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": 1.5,
+     "line": "1 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Lars Steiner",
+     "country": "switzerland",
+     "score": 1.0,
+     "line": "0 G, 1 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "SUI"
+    },
+    {
+     "name": "Carlos Händel",
+     "country": "germany",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": true,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": null,
+     "line": "no games yet",
+     "pos": null,
+     "live": false,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Goalies (Latvia)",
+     "country": "latvia",
+     "pos": "G",
+     "score": null,
+     "line": "no games yet",
+     "live": false,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Niklas Aaram-Olsen",
+     "country": "norway",
+     "score": 1.0,
+     "line": "0 G, 1 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: United States / S: Sweden / B: Canada",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Chase Reid",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null,
+     "abbr": ""
+    }
+   ],
    "rank": 3
   },
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 8.5,
+   "score": 8.8,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -386,8 +386,8 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": 3.0,
-     "line": "10 saves / 10 shots",
+     "score": 3.3,
+     "line": "11 saves / 11 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -490,7 +490,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 7.8,
+   "score": 5.8,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -504,8 +504,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 2.0,
-     "line": "1 G, 0 A in 1 GP",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -609,7 +609,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 7.5,
+   "score": 5.5,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -623,8 +623,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 2.0,
-     "line": "1 G, 0 A in 1 GP",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -728,7 +728,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 5.8,
+   "score": 3.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -742,8 +742,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 2.0,
-     "line": "1 G, 0 A in 1 GP",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -847,7 +847,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 4.2,
+   "score": 2.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -861,8 +861,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 2.0,
-     "line": "1 G, 0 A in 1 GP",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -966,7 +966,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 3.4,
+   "score": 1.4,
    "players": [
     {
      "name": "Landon DuPont",
@@ -980,8 +980,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 2.0,
-     "line": "1 G, 0 A in 1 GP",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T02:48:51+00:00"
+ "updated": "2026-12-27T02:53:54+00:00"
 }
