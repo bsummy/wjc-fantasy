@@ -252,7 +252,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 12.9,
+   "score": 13.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -266,8 +266,8 @@
     {
      "name": "Ethan Wyttenbach",
      "country": "united-states",
-     "score": 3.0,
-     "line": "2 G, 0 A in 1 GP",
+     "score": 4.0,
+     "line": "2 G, 1 A in 1 GP",
      "pos": "F",
      "live": true,
      "abbr": "USA"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T03:59:35+00:00"
+ "updated": "2026-12-27T04:04:38+00:00"
 }
