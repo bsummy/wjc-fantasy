@@ -371,7 +371,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 7.9,
+   "score": 8.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -422,8 +422,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -3.6,
-     "line": "15 saves / 18 shots",
+     "score": -3.3,
+     "line": "16 saves / 19 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 1.4,
+   "score": 1.7,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1017,8 +1017,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -3.6,
-     "line": "15 saves / 18 shots",
+     "score": -3.3,
+     "line": "16 saves / 19 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 0.4,
+   "score": 0.7,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1255,8 +1255,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -3.6,
-     "line": "15 saves / 18 shots",
+     "score": -3.3,
+     "line": "16 saves / 19 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-27T00:19:55+00:00"
+ "updated": "2026-12-27T00:24:57+00:00"
 }
