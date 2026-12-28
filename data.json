@@ -490,7 +490,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 15.0,
+   "score": 15.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -541,8 +541,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -7.5,
-     "line": "38 saves / 45 shots",
+     "score": -7.2,
+     "line": "39 saves / 46 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -845,6 +845,125 @@
    "rank": 7
   },
   {
+   "name": "Jack Fischer",
+   "note": "",
+   "score": 6.8,
+   "players": [
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": 3.5,
+     "line": "1 G, 1 A in 1 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Wyatt Cullen",
+     "country": "united-states",
+     "score": 1.5,
+     "line": "1 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "USA"
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": 6.5,
+     "line": "1 G, 3 A in 2 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": 2.5,
+     "line": "1 G, 1 A in 2 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": -7.2,
+     "line": "39 saves / 46 shots",
+     "live": true,
+     "abbr": "SUI"
+    },
+    {
+     "name": "Tobias Krestan",
+     "country": "germany",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Daniels Serkins",
+     "country": "latvia",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Linus Loob Trygg",
+     "country": "norway",
+     "score": 0.0,
+     "line": "0 G, 0 A in 2 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Jack Ivankovic",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "U.S. Collegiate Selects",
+     "score": null,
+     "abbr": ""
+    }
+   ],
+   "rank": 8
+  },
+  {
    "name": "Joey Verkerke",
    "note": "",
    "score": 6.8,
@@ -957,125 +1076,6 @@
      "name": "Spengler Cup pick",
      "pos": "",
      "line": "Frölunda HC",
-     "score": null,
-     "abbr": ""
-    }
-   ],
-   "rank": 8
-  },
-  {
-   "name": "Jack Fischer",
-   "note": "",
-   "score": 6.5,
-   "players": [
-    {
-     "name": "Landon DuPont",
-     "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Wyatt Cullen",
-     "country": "united-states",
-     "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "USA"
-    },
-    {
-     "name": "Sascha Boumedienne",
-     "country": "sweden",
-     "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Lasse Boelius",
-     "country": "finland",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Adam Benák",
-     "country": "czechia",
-     "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Goalies (Switzerland)",
-     "country": "switzerland",
-     "pos": "G",
-     "score": -7.5,
-     "line": "38 saves / 45 shots",
-     "live": true,
-     "abbr": "SUI"
-    },
-    {
-     "name": "Tobias Krestan",
-     "country": "germany",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Daniels Serkins",
-     "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Linus Loob Trygg",
-     "country": "norway",
-     "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
-     "pos": "F",
-     "live": true,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: Canada / S: United States / B: Sweden",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Jack Ivankovic",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "U.S. Collegiate Selects",
      "score": null,
      "abbr": ""
     }
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 1.0,
+   "score": 1.3,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1255,8 +1255,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -7.5,
-     "line": "38 saves / 45 shots",
+     "score": -7.2,
+     "line": "39 saves / 46 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T00:00:07+00:00"
+ "updated": "2026-12-28T00:05:10+00:00"
 }
