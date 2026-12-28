@@ -14,7 +14,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 29.9,
+   "score": 31.4,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -46,8 +46,8 @@
     {
      "name": "Oscar Hemming",
      "country": "finland",
-     "score": 4.5,
-     "line": "1 G, 3 A in 2 GP",
+     "score": 6.0,
+     "line": "2 G, 3 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -252,7 +252,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 23.3,
+   "score": 24.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -284,8 +284,8 @@
     {
      "name": "Matias Vanhanen",
      "country": "finland",
-     "score": 6.5,
-     "line": "1 G, 5 A in 2 GP",
+     "score": 7.5,
+     "line": "1 G, 6 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -371,7 +371,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 20.9,
+   "score": 22.4,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -403,8 +403,8 @@
     {
      "name": "Oscar Hemming",
      "country": "finland",
-     "score": 4.5,
-     "line": "1 G, 3 A in 2 GP",
+     "score": 6.0,
+     "line": "2 G, 3 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -609,7 +609,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 16.1,
+   "score": 17.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -641,8 +641,8 @@
     {
      "name": "Matias Vanhanen",
      "country": "finland",
-     "score": 6.5,
-     "line": "1 G, 5 A in 2 GP",
+     "score": 7.5,
+     "line": "1 G, 6 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -728,7 +728,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 12.4,
+   "score": 13.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -760,8 +760,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
+     "score": 1.5,
+     "line": "0 G, 1 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -847,7 +847,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 8.3,
+   "score": 9.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -879,8 +879,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
+     "score": 1.5,
+     "line": "0 G, 1 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 6.6,
+   "score": 8.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -998,8 +998,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
+     "score": 1.5,
+     "line": "0 G, 1 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 0.1,
+   "score": 1.6,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1236,8 +1236,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
+     "score": 1.5,
+     "line": "0 G, 1 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T01:56:29+00:00"
+ "updated": "2026-12-28T02:01:32+00:00"
 }
