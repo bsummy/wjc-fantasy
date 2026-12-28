@@ -47,9 +47,9 @@
      "name": "Oscar Hemming",
      "country": "finland",
      "score": 4.5,
-     "line": "1 G, 3 A in 1 GP",
+     "line": "1 G, 3 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -67,16 +67,16 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "David Lewandowski",
      "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -103,7 +103,7 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -166,9 +166,9 @@
      "name": "Max Westergård",
      "country": "finland",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -186,16 +186,16 @@
      "score": 1.0,
      "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "Carlos Händel",
      "country": "germany",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -222,7 +222,7 @@
      "score": 2.0,
      "line": "0 G, 2 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -285,9 +285,9 @@
      "name": "Matias Vanhanen",
      "country": "finland",
      "score": 5.5,
-     "line": "1 G, 4 A in 1 GP",
+     "line": "1 G, 4 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -305,16 +305,16 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "Carlos Händel",
      "country": "germany",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -341,7 +341,7 @@
      "score": 3.5,
      "line": "1 G, 2 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -404,9 +404,9 @@
      "name": "Oscar Hemming",
      "country": "finland",
      "score": 4.5,
-     "line": "1 G, 3 A in 1 GP",
+     "line": "1 G, 3 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -424,16 +424,16 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "Carlos Händel",
      "country": "germany",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -460,7 +460,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -525,7 +525,7 @@
      "pos": "G",
      "score": 0.0,
      "line": "18 saves / 20 shots",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -543,16 +543,16 @@
      "score": 1.0,
      "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "Carlos Händel",
      "country": "germany",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -579,7 +579,7 @@
      "score": 1.0,
      "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -642,9 +642,9 @@
      "name": "Matias Vanhanen",
      "country": "finland",
      "score": 5.5,
-     "line": "1 G, 4 A in 1 GP",
+     "line": "1 G, 4 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -662,16 +662,16 @@
      "pos": "G",
      "score": -9.9,
      "line": "48 saves / 57 shots",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "David Lewandowski",
      "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -698,7 +698,7 @@
      "score": 2.0,
      "line": "0 G, 2 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -761,9 +761,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -781,16 +781,16 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "David Lewandowski",
      "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -817,7 +817,7 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -880,9 +880,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -900,16 +900,16 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "David Lewandowski",
      "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -936,7 +936,7 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -999,9 +999,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1019,16 +1019,16 @@
      "pos": "G",
      "score": -9.9,
      "line": "48 saves / 57 shots",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "Tobias Krestan",
      "country": "germany",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -1055,7 +1055,7 @@
      "score": 1.0,
      "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1118,9 +1118,9 @@
      "name": "Max Westergård",
      "country": "finland",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1138,16 +1138,16 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "David Lewandowski",
      "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -1174,7 +1174,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 1 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1237,9 +1237,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1257,16 +1257,16 @@
      "pos": "G",
      "score": -9.9,
      "line": "48 saves / 57 shots",
-     "live": true,
+     "live": false,
      "abbr": "SUI"
     },
     {
      "name": "David Lewandowski",
      "country": "germany",
-     "score": null,
-     "line": "no games yet",
-     "pos": null,
-     "live": false,
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": true,
      "abbr": "GER"
     },
     {
@@ -1293,7 +1293,7 @@
      "score": 1.5,
      "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T01:36:16+00:00"
+ "updated": "2026-12-28T01:41:19+00:00"
 }
