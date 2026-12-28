@@ -14,7 +14,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 36.5,
+   "score": 34.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -92,8 +92,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 6.0,
-     "line": "47 saves / 50 shots",
+     "score": 4.2,
+     "line": "50 saves / 54 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -133,13 +133,13 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 31.5,
+   "score": 31.2,
    "players": [
     {
      "name": "Landon DuPont",
      "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "CAN"
@@ -211,8 +211,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 6.0,
-     "line": "47 saves / 50 shots",
+     "score": 4.2,
+     "line": "50 saves / 54 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -252,13 +252,13 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 27.3,
+   "score": 28.8,
    "players": [
     {
      "name": "Landon DuPont",
      "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "CAN"
@@ -490,13 +490,13 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 21.1,
+   "score": 22.6,
    "players": [
     {
      "name": "Landon DuPont",
      "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "CAN"
@@ -728,13 +728,13 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 18.4,
+   "score": 19.9,
    "players": [
     {
      "name": "Landon DuPont",
      "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "CAN"
@@ -847,13 +847,13 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 14.3,
+   "score": 15.8,
    "players": [
     {
      "name": "Landon DuPont",
      "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "CAN"
@@ -966,13 +966,13 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 12.6,
+   "score": 14.1,
    "players": [
     {
      "name": "Landon DuPont",
      "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "CAN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T23:17:09+00:00"
+ "updated": "2026-12-28T23:32:19+00:00"
 }
