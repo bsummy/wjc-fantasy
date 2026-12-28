@@ -490,7 +490,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 17.2,
+   "score": 17.5,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -523,8 +523,8 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": -1.8,
-     "line": "21 saves / 24 shots",
+     "score": -1.5,
+     "line": "22 saves / 25 shots",
      "live": true,
      "abbr": "FIN"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T02:01:32+00:00"
+ "updated": "2026-12-28T02:38:26+00:00"
 }
