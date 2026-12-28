@@ -252,7 +252,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 25.3,
+   "score": 26.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -266,8 +266,8 @@
     {
      "name": "Ethan Wyttenbach",
      "country": "united-states",
-     "score": 5.0,
-     "line": "2 G, 2 A in 2 GP",
+     "score": 6.0,
+     "line": "2 G, 3 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "USA"
@@ -1085,7 +1085,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 7.1,
+   "score": 8.0,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -1100,8 +1100,8 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": -2.4,
-     "line": "37 saves / 42 shots",
+     "score": -1.5,
+     "line": "40 saves / 45 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T22:06:18+00:00"
+ "updated": "2026-12-28T22:11:22+00:00"
 }
