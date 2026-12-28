@@ -14,15 +14,15 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 35.9,
+   "score": 36.5,
    "players": [
     {
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -92,9 +92,9 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 5.4,
-     "line": "45 saves / 48 shots",
-     "live": false,
+     "score": 6.0,
+     "line": "47 saves / 50 shots",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -133,15 +133,15 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 30.9,
+   "score": 31.5,
    "players": [
     {
      "name": "Landon DuPont",
      "country": "canada",
      "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
+     "line": "1 G, 1 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -211,9 +211,9 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": 5.4,
-     "line": "45 saves / 48 shots",
-     "live": false,
+     "score": 6.0,
+     "line": "47 saves / 50 shots",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -258,9 +258,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
+     "line": "1 G, 1 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -330,9 +330,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -377,9 +377,9 @@
      "name": "Caleb Malhotra",
      "country": "canada",
      "score": 2.5,
-     "line": "1 G, 1 A in 1 GP",
+     "line": "1 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -449,9 +449,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -496,9 +496,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
+     "line": "1 G, 1 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -568,9 +568,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -615,9 +615,9 @@
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -687,9 +687,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -734,9 +734,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
+     "line": "1 G, 1 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -806,9 +806,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -853,9 +853,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
+     "line": "1 G, 1 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -925,9 +925,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -972,9 +972,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 3.5,
-     "line": "1 G, 1 A in 1 GP",
+     "line": "1 G, 1 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1044,9 +1044,9 @@
      "name": "Daniels Serkins",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1091,9 +1091,9 @@
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 3.0,
-     "line": "0 G, 2 A in 1 GP",
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1163,9 +1163,9 @@
      "name": "Krisjanis Sarts",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1210,9 +1210,9 @@
      "name": "Cole Reschny",
      "country": "canada",
      "score": 1.0,
-     "line": "0 G, 1 A in 1 GP",
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1282,9 +1282,9 @@
      "name": "Rolands Naglis",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T23:12:06+00:00"
+ "updated": "2026-12-28T23:17:09+00:00"
 }
