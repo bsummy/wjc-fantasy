@@ -609,7 +609,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 16.6,
+   "score": 16.9,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -642,8 +642,8 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": -2.4,
-     "line": "28 saves / 32 shots",
+     "score": -2.1,
+     "line": "29 saves / 33 shots",
      "live": true,
      "abbr": "FIN"
     },
@@ -728,7 +728,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 13.9,
+   "score": 15.4,
    "players": [
     {
      "name": "Landon DuPont",
@@ -760,8 +760,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "score": 3.0,
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -847,7 +847,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 9.8,
+   "score": 11.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -879,8 +879,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "score": 3.0,
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 9.6,
+   "score": 11.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -998,8 +998,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "score": 3.0,
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 1.6,
+   "score": 3.1,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1236,8 +1236,8 @@
     {
      "name": "Lasse Boelius",
      "country": "finland",
-     "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "score": 3.0,
+     "line": "0 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "FIN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T03:38:54+00:00"
+ "updated": "2026-12-28T03:43:57+00:00"
 }
