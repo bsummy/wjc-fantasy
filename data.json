@@ -1085,7 +1085,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 3.2,
+   "score": 4.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -1153,8 +1153,8 @@
     {
      "name": "Adam Goljer",
      "country": "slovakia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
+     "score": 1.5,
+     "line": "0 G, 1 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T20:45:15+00:00"
+ "updated": "2026-12-28T20:50:18+00:00"
 }
