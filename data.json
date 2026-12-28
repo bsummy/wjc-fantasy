@@ -490,7 +490,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 19.0,
+   "score": 17.5,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -576,8 +576,8 @@
     {
      "name": "Linus Loob Trygg",
      "country": "norway",
-     "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "NOR"
@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 8.1,
+   "score": 6.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1052,8 +1052,8 @@
     {
      "name": "Linus Loob Trygg",
      "country": "norway",
-     "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 2 GP",
      "pos": "F",
      "live": true,
      "abbr": "NOR"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T01:21:02+00:00"
+ "updated": "2026-12-28T01:36:16+00:00"
 }
