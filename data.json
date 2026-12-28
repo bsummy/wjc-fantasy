@@ -14,7 +14,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 32.9,
+   "score": 34.4,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -28,8 +28,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -133,7 +133,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 27.9,
+   "score": 29.4,
    "players": [
     {
      "name": "Landon DuPont",
@@ -147,8 +147,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -371,7 +371,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 23.9,
+   "score": 25.4,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -385,8 +385,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -490,7 +490,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 18.1,
+   "score": 19.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -504,8 +504,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -609,7 +609,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 17.5,
+   "score": 19.0,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -623,8 +623,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -728,7 +728,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 15.4,
+   "score": 16.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -742,8 +742,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -847,7 +847,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 11.3,
+   "score": 12.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -861,8 +861,8 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 3.1,
+   "score": 5.1,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1218,8 +1218,8 @@
     {
      "name": "Tommy Bleyl",
      "country": "united-states",
-     "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "score": 5.0,
+     "line": "1 G, 2 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "USA"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T22:11:22+00:00"
+ "updated": "2026-12-28T22:16:26+00:00"
 }
