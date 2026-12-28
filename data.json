@@ -1085,7 +1085,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 11.0,
+   "score": 9.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -1100,8 +1100,8 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": 1.5,
-     "line": "50 saves / 55 shots",
+     "score": -1.8,
+     "line": "48 saves / 54 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -1153,8 +1153,8 @@
     {
      "name": "Adam Goljer",
      "country": "slovakia",
-     "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "score": 3.5,
+     "line": "1 G, 1 A in 2 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-28T22:56:52+00:00"
+ "updated": "2026-12-28T23:01:56+00:00"
 }
