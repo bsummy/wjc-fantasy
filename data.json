@@ -609,7 +609,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 22.4,
+   "score": 22.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -642,8 +642,8 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": -0.6,
-     "line": "43 saves / 48 shots",
+     "score": -0.3,
+     "line": "44 saves / 49 shots",
      "live": true,
      "abbr": "FIN"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 14.9,
+   "score": 15.5,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -981,8 +981,8 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": -0.6,
-     "line": "61 saves / 68 shots",
+     "score": 0.0,
+     "line": "63 saves / 70 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T22:13:19+00:00"
+ "updated": "2026-12-29T22:53:44+00:00"
 }
