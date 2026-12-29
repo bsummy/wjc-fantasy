@@ -20,9 +20,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -101,9 +101,9 @@
      "name": "Mikkel Eriksen",
      "country": "norway",
      "score": 3.5,
-     "line": "1 G, 2 A in 2 GP",
+     "line": "1 G, 2 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -139,9 +139,9 @@
      "name": "Caleb Malhotra",
      "country": "canada",
      "score": 3.5,
-     "line": "1 G, 2 A in 2 GP",
+     "line": "1 G, 2 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -220,9 +220,9 @@
      "name": "Nils Sunde",
      "country": "norway",
      "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
+     "line": "0 G, 0 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -258,9 +258,9 @@
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -339,9 +339,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -377,9 +377,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -458,9 +458,9 @@
      "name": "Niklas Aaram-Olsen",
      "country": "norway",
      "score": 2.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -496,9 +496,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -577,9 +577,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -609,15 +609,15 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 23.3,
+   "score": 23.6,
    "players": [
     {
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -642,8 +642,8 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": 0.3,
-     "line": "46 saves / 51 shots",
+     "score": 0.6,
+     "line": "47 saves / 52 shots",
      "live": true,
      "abbr": "FIN"
     },
@@ -696,9 +696,9 @@
      "name": "Linus Loob Trygg",
      "country": "norway",
      "score": 1.0,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -734,9 +734,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -815,9 +815,9 @@
      "name": "Niklas Aaram-Olsen",
      "country": "norway",
      "score": 2.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -853,9 +853,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -934,9 +934,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -966,23 +966,23 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 16.7,
+   "score": 17.3,
    "players": [
     {
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": 1.2,
-     "line": "67 saves / 74 shots",
+     "score": 1.8,
+     "line": "69 saves / 76 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -1053,9 +1053,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -1091,9 +1091,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1172,9 +1172,9 @@
      "name": "Linus Loob Trygg",
      "country": "norway",
      "score": 1.0,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -1210,9 +1210,9 @@
      "name": "Cole Reschny",
      "country": "canada",
      "score": 1.0,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1291,9 +1291,9 @@
      "name": "Tinus Luc Koblar",
      "country": "norway",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "NOR"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T23:08:56+00:00"
+ "updated": "2026-12-29T23:14:00+00:00"
 }
