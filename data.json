@@ -14,7 +14,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 31.2,
+   "score": 31.5,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -56,8 +56,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.3,
-     "line": "35 saves / 39 shots",
+     "score": 0.0,
+     "line": "36 saves / 40 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -371,7 +371,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 24.7,
+   "score": 25.0,
    "players": [
     {
      "name": "Landon DuPont",
@@ -413,8 +413,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.3,
-     "line": "35 saves / 39 shots",
+     "score": 0.0,
+     "line": "36 saves / 40 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -609,7 +609,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 23.6,
+   "score": 23.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -660,8 +660,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -11.4,
-     "line": "61 saves / 72 shots",
+     "score": -11.1,
+     "line": "62 saves / 73 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 15.1,
+   "score": 15.4,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1017,8 +1017,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -11.4,
-     "line": "61 saves / 72 shots",
+     "score": -11.1,
+     "line": "62 saves / 73 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 5.1,
+   "score": 5.4,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1255,8 +1255,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -11.4,
-     "line": "61 saves / 72 shots",
+     "score": -11.1,
+     "line": "62 saves / 73 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T20:06:42+00:00"
+ "updated": "2026-12-29T20:11:47+00:00"
 }
