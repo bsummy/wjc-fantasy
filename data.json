@@ -966,7 +966,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 13.0,
+   "score": 13.3,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -981,8 +981,8 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": -1.5,
-     "line": "49 saves / 55 shots",
+     "score": -1.2,
+     "line": "50 saves / 56 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T20:52:17+00:00"
+ "updated": "2026-12-29T20:57:21+00:00"
 }
