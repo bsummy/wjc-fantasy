@@ -29,9 +29,9 @@
      "name": "Ethan Wyttenbach",
      "country": "united-states",
      "score": 7.0,
-     "line": "2 G, 4 A in 2 GP",
+     "line": "2 G, 4 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -47,9 +47,9 @@
      "name": "Matias Vanhanen",
      "country": "finland",
      "score": 8.5,
-     "line": "1 G, 7 A in 2 GP",
+     "line": "1 G, 7 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -148,9 +148,9 @@
      "name": "Chase Reid",
      "country": "united-states",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -166,9 +166,9 @@
      "name": "Oscar Hemming",
      "country": "finland",
      "score": 7.5,
-     "line": "3 G, 3 A in 2 GP",
+     "line": "3 G, 3 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -267,9 +267,9 @@
      "name": "Chase Reid",
      "country": "united-states",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -285,9 +285,9 @@
      "name": "Oscar Hemming",
      "country": "finland",
      "score": 7.5,
-     "line": "3 G, 3 A in 2 GP",
+     "line": "3 G, 3 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -386,9 +386,9 @@
      "name": "Chase Reid",
      "country": "united-states",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -404,9 +404,9 @@
      "name": "Max Westergård",
      "country": "finland",
      "score": 2.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -505,9 +505,9 @@
      "name": "Chase Reid",
      "country": "united-states",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -523,9 +523,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -609,7 +609,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 21.5,
+   "score": 21.8,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -624,9 +624,9 @@
      "name": "Chase Reid",
      "country": "united-states",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -642,9 +642,9 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": -1.5,
-     "line": "31 saves / 35 shots",
-     "live": false,
+     "score": -1.2,
+     "line": "32 saves / 36 shots",
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -743,9 +743,9 @@
      "name": "Chase Reid",
      "country": "united-states",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -761,9 +761,9 @@
      "name": "Matias Vanhanen",
      "country": "finland",
      "score": 8.5,
-     "line": "1 G, 7 A in 2 GP",
+     "line": "1 G, 7 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -862,9 +862,9 @@
      "name": "Chase Reid",
      "country": "united-states",
      "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
+     "line": "1 G, 3 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -880,9 +880,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -983,7 +983,7 @@
      "pos": "G",
      "score": -1.5,
      "line": "49 saves / 55 shots",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -999,9 +999,9 @@
      "name": "Max Westergård",
      "country": "finland",
      "score": 2.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1100,9 +1100,9 @@
      "name": "Wyatt Cullen",
      "country": "united-states",
      "score": 3.0,
-     "line": "2 G, 0 A in 2 GP",
+     "line": "2 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -1118,9 +1118,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1219,9 +1219,9 @@
      "name": "Tommy Bleyl",
      "country": "united-states",
      "score": 5.0,
-     "line": "1 G, 2 A in 2 GP",
+     "line": "1 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -1237,9 +1237,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T20:37:05+00:00"
+ "updated": "2026-12-29T20:42:09+00:00"
 }
