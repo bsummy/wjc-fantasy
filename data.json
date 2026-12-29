@@ -65,9 +65,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -177,16 +177,16 @@
      "pos": "G",
      "score": -3.6,
      "line": "24 saves / 28 shots",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -294,18 +294,18 @@
      "name": "Adam Novotný",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -413,9 +413,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -424,7 +424,7 @@
      "pos": "G",
      "score": -9.9,
      "line": "48 saves / 57 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -532,18 +532,18 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 1.0,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -653,16 +653,16 @@
      "pos": "G",
      "score": -3.6,
      "line": "24 saves / 28 shots",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -770,18 +770,18 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 1.0,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -889,18 +889,18 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1008,9 +1008,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 2 GP",
+     "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1019,7 +1019,7 @@
      "pos": "G",
      "score": -9.9,
      "line": "48 saves / 57 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1127,18 +1127,18 @@
      "name": "Václav Nestrašil",
      "country": "czechia",
      "score": 1.5,
-     "line": "1 G, 0 A in 1 GP",
+     "line": "1 G, 0 A in 2 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1246,9 +1246,9 @@
      "name": "Václav Nestrašil",
      "country": "czechia",
      "score": 3.0,
-     "line": "2 G, 0 A in 2 GP",
+     "line": "2 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1257,7 +1257,7 @@
      "pos": "G",
      "score": -9.9,
      "line": "48 saves / 57 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T01:49:06+00:00"
+ "updated": "2026-12-29T18:12:10+00:00"
 }
