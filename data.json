@@ -14,7 +14,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 30.6,
+   "score": 30.9,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -56,8 +56,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.9,
-     "line": "33 saves / 37 shots",
+     "score": -0.6,
+     "line": "34 saves / 38 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -369,6 +369,125 @@
    "rank": 3
   },
   {
+   "name": "Bennett Summy",
+   "note": "",
+   "score": 24.4,
+   "players": [
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": 6.5,
+     "line": "1 G, 3 A in 2 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": 6.5,
+     "line": "1 G, 3 A in 2 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "USA"
+    },
+    {
+     "name": "Eddie Genborg",
+     "country": "sweden",
+     "score": 4.5,
+     "line": "3 G, 0 A in 2 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Lasse Boelius",
+     "country": "finland",
+     "score": 3.0,
+     "line": "0 G, 2 A in 2 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Goalies (Czechia)",
+     "country": "czechia",
+     "pos": "G",
+     "score": -0.6,
+     "line": "34 saves / 38 shots",
+     "live": true,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": 1.5,
+     "line": "1 G, 0 A in 3 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "SUI"
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": 1.5,
+     "line": "0 G, 1 A in 2 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": 0.0,
+     "line": "0 G, 0 A in 2 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Tinus Luc Koblar",
+     "country": "norway",
+     "score": 1.5,
+     "line": "1 G, 0 A in 2 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null,
+     "abbr": ""
+    }
+   ],
+   "rank": 4
+  },
+  {
    "name": "Beckett Hinchsliff",
    "note": "",
    "score": 24.1,
@@ -485,131 +604,12 @@
      "abbr": ""
     }
    ],
-   "rank": 4
-  },
-  {
-   "name": "Bennett Summy",
-   "note": "",
-   "score": 24.1,
-   "players": [
-    {
-     "name": "Landon DuPont",
-     "country": "canada",
-     "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Chase Reid",
-     "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 2 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "USA"
-    },
-    {
-     "name": "Eddie Genborg",
-     "country": "sweden",
-     "score": 4.5,
-     "line": "3 G, 0 A in 2 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Lasse Boelius",
-     "country": "finland",
-     "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Goalies (Czechia)",
-     "country": "czechia",
-     "pos": "G",
-     "score": -0.9,
-     "line": "33 saves / 37 shots",
-     "live": true,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Jonah Neuenschwander",
-     "country": "switzerland",
-     "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
-     "pos": "F",
-     "live": true,
-     "abbr": "SUI"
-    },
-    {
-     "name": "David Lewandowski",
-     "country": "germany",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Rudolfs Berzkalns",
-     "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 2 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Tinus Luc Koblar",
-     "country": "norway",
-     "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: Canada / S: United States / B: Sweden",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Landon DuPont",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "Frölunda HC",
-     "score": null,
-     "abbr": ""
-    }
-   ],
    "rank": 5
   },
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 23.6,
+   "score": 23.0,
    "players": [
     {
      "name": "Landon DuPont",
@@ -660,8 +660,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -11.4,
-     "line": "61 saves / 72 shots",
+     "score": -12.0,
+     "line": "59 saves / 70 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 15.1,
+   "score": 14.5,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1017,8 +1017,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -11.4,
-     "line": "61 saves / 72 shots",
+     "score": -12.0,
+     "line": "59 saves / 70 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 5.1,
+   "score": 4.5,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1255,8 +1255,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -11.4,
-     "line": "61 saves / 72 shots",
+     "score": -12.0,
+     "line": "59 saves / 70 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T19:36:17+00:00"
+ "updated": "2026-12-29T19:41:22+00:00"
 }
