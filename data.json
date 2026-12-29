@@ -1204,13 +1204,13 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 7.1,
+   "score": 8.1,
    "players": [
     {
      "name": "Cole Reschny",
      "country": "canada",
-     "score": 2.0,
-     "line": "0 G, 2 A in 3 GP",
+     "score": 3.0,
+     "line": "0 G, 3 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "CAN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-29T23:34:16+00:00"
+ "updated": "2026-12-29T23:44:23+00:00"
 }
