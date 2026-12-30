@@ -133,13 +133,13 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 30.3,
+   "score": 31.3,
    "players": [
     {
      "name": "Caleb Malhotra",
      "country": "canada",
-     "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "score": 4.5,
+     "line": "1 G, 3 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "CAN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-30T00:45:11+00:00"
+ "updated": "2026-12-30T01:15:25+00:00"
 }
