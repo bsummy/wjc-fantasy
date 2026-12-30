@@ -371,7 +371,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 27.1,
+   "score": 26.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -457,8 +457,8 @@
     {
      "name": "Niklas Aaram-Olsen",
      "country": "norway",
-     "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "score": 3.0,
+     "line": "0 G, 3 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "NOR"
@@ -609,7 +609,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 25.1,
+   "score": 24.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -695,8 +695,8 @@
     {
      "name": "Niklas Aaram-Olsen",
      "country": "norway",
-     "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "score": 3.0,
+     "line": "0 G, 3 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "NOR"
@@ -1204,13 +1204,13 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 10.6,
+   "score": 11.6,
    "players": [
     {
      "name": "Cole Reschny",
      "country": "canada",
-     "score": 4.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 5.5,
+     "line": "1 G, 4 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "CAN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-30T00:35:04+00:00"
+ "updated": "2026-12-30T00:45:11+00:00"
 }
