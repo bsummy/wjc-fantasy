@@ -22,7 +22,7 @@
      "score": 6.0,
      "line": "2 G, 3 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -103,7 +103,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -141,7 +141,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -222,7 +222,7 @@
      "score": 3.5,
      "line": "1 G, 2 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -260,7 +260,7 @@
      "score": 4.5,
      "line": "0 G, 3 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -341,7 +341,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -379,7 +379,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -460,7 +460,7 @@
      "score": 3.0,
      "line": "0 G, 3 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -498,7 +498,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -579,7 +579,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -617,7 +617,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -698,7 +698,7 @@
      "score": 3.0,
      "line": "0 G, 3 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -736,7 +736,7 @@
      "score": 4.5,
      "line": "0 G, 3 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -817,7 +817,7 @@
      "score": 1.0,
      "line": "0 G, 1 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -855,7 +855,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -936,7 +936,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -974,7 +974,7 @@
      "score": 4.5,
      "line": "0 G, 3 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -1055,7 +1055,7 @@
      "score": 1.0,
      "line": "0 G, 1 A in 2 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1093,7 +1093,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 3 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -1174,7 +1174,7 @@
      "score": 1.0,
      "line": "0 G, 1 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1212,7 +1212,7 @@
      "score": 5.5,
      "line": "1 G, 4 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "CAN"
     },
     {
@@ -1293,7 +1293,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 3 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-30T01:35:34+00:00"
+ "updated": "2026-12-30T01:40:37+00:00"
 }
