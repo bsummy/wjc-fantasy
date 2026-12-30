@@ -74,18 +74,18 @@
      "name": "Carlos Händel",
      "country": "germany",
      "score": 6.0,
-     "line": "0 G, 4 A in 3 GP",
+     "line": "0 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -193,18 +193,18 @@
      "name": "Carlos Händel",
      "country": "germany",
      "score": 6.0,
-     "line": "0 G, 4 A in 3 GP",
+     "line": "0 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Adam Nemec",
      "country": "slovakia",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -312,18 +312,18 @@
      "name": "Carlos Händel",
      "country": "germany",
      "score": 6.0,
-     "line": "0 G, 4 A in 3 GP",
+     "line": "0 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -431,18 +431,18 @@
      "name": "David Lewandowski",
      "country": "germany",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -550,18 +550,18 @@
      "name": "David Lewandowski",
      "country": "germany",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -669,18 +669,18 @@
      "name": "Carlos Händel",
      "country": "germany",
      "score": 6.0,
-     "line": "0 G, 4 A in 3 GP",
+     "line": "0 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -788,18 +788,18 @@
      "name": "David Lewandowski",
      "country": "germany",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -907,18 +907,18 @@
      "name": "David Lewandowski",
      "country": "germany",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -1026,18 +1026,18 @@
      "name": "David Lewandowski",
      "country": "germany",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Adam Goljer",
      "country": "slovakia",
      "score": 3.5,
-     "line": "1 G, 1 A in 2 GP",
+     "line": "1 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -1145,18 +1145,18 @@
      "name": "Tobias Krestan",
      "country": "germany",
      "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
+     "line": "1 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -1264,18 +1264,18 @@
      "name": "David Lewandowski",
      "country": "germany",
      "score": 1.5,
-     "line": "1 G, 0 A in 2 GP",
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
      "score": 1.5,
-     "line": "0 G, 1 A in 2 GP",
+     "line": "0 G, 1 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SVK"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-30T21:38:41+00:00"
+ "updated": "2026-12-30T22:44:13+00:00"
 }
