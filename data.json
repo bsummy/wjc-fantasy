@@ -14,7 +14,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 35.7,
+   "score": 36.7,
    "players": [
     {
      "name": "Landon DuPont",
@@ -91,8 +91,8 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "LAT"
@@ -133,7 +133,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 34.3,
+   "score": 35.3,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -210,8 +210,8 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "LAT"
@@ -371,7 +371,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 29.8,
+   "score": 30.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -448,8 +448,8 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "LAT"
@@ -609,7 +609,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 27.9,
+   "score": 28.9,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -686,8 +686,8 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "LAT"
@@ -728,7 +728,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 27.6,
+   "score": 28.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -805,8 +805,8 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "LAT"
@@ -847,7 +847,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 25.7,
+   "score": 26.7,
    "players": [
     {
      "name": "Landon DuPont",
@@ -924,8 +924,8 @@
     {
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "score": 1.0,
+     "line": "0 G, 1 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "LAT"
@@ -1085,7 +1085,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 16.1,
+   "score": 17.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1162,8 +1162,8 @@
     {
      "name": "Daniels Serkins",
      "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "score": 1.5,
+     "line": "1 G, 0 A in 3 GP",
      "pos": "F",
      "live": true,
      "abbr": "LAT"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-30T20:18:29+00:00"
+ "updated": "2026-12-30T20:28:36+00:00"
 }
