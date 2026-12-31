@@ -252,7 +252,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 39.5,
+   "score": 39.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -330,8 +330,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": -4.5,
-     "line": "102 saves / 115 shots",
+     "score": -4.2,
+     "line": "103 saves / 116 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -490,7 +490,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 36.4,
+   "score": 36.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -541,8 +541,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -12.6,
-     "line": "66 saves / 78 shots",
+     "score": -12.9,
+     "line": "65 saves / 77 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -609,7 +609,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 35.5,
+   "score": 35.8,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -687,8 +687,8 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": -4.5,
-     "line": "102 saves / 115 shots",
+     "score": -4.2,
+     "line": "103 saves / 116 shots",
      "live": true,
      "abbr": "LAT"
     },
@@ -1085,7 +1085,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 22.4,
+   "score": 22.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1136,8 +1136,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -12.6,
-     "line": "66 saves / 78 shots",
+     "score": -12.9,
+     "line": "65 saves / 77 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 18.9,
+   "score": 18.6,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1255,8 +1255,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -12.6,
-     "line": "66 saves / 78 shots",
+     "score": -12.9,
+     "line": "65 saves / 77 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T18:17:45+00:00"
+ "updated": "2026-12-31T18:22:49+00:00"
 }
