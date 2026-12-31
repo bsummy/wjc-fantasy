@@ -65,9 +65,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
+     "line": "1 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -92,9 +92,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -184,9 +184,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
+     "line": "1 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -211,9 +211,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -252,7 +252,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 38.3,
+   "score": 38.6,
    "players": [
     {
      "name": "Landon DuPont",
@@ -303,9 +303,9 @@
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 1.0,
-     "line": "0 G, 1 A in 3 GP",
+     "line": "0 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -330,9 +330,9 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": -5.7,
-     "line": "98 saves / 111 shots",
-     "live": false,
+     "score": -5.4,
+     "line": "99 saves / 112 shots",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -422,9 +422,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
+     "line": "1 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -449,9 +449,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -543,7 +543,7 @@
      "pos": "G",
      "score": -12.9,
      "line": "65 saves / 77 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -568,9 +568,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -660,9 +660,9 @@
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 1.0,
-     "line": "0 G, 1 A in 3 GP",
+     "line": "0 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -687,9 +687,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -728,7 +728,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 34.3,
+   "score": 34.6,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -779,9 +779,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
+     "line": "1 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -806,9 +806,9 @@
      "name": "Goalies (Latvia)",
      "country": "latvia",
      "pos": "G",
-     "score": -5.7,
-     "line": "98 saves / 111 shots",
-     "live": false,
+     "score": -5.4,
+     "line": "99 saves / 112 shots",
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -898,9 +898,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
+     "line": "1 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -925,9 +925,9 @@
      "name": "Rudolfs Berzkalns",
      "country": "latvia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1017,9 +1017,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 1.5,
-     "line": "1 G, 0 A in 3 GP",
+     "line": "1 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1044,9 +1044,9 @@
      "name": "Krisjanis Sarts",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "line": "0 G, 0 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1138,7 +1138,7 @@
      "pos": "G",
      "score": -12.9,
      "line": "65 saves / 77 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1163,9 +1163,9 @@
      "name": "Daniels Serkins",
      "country": "latvia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1257,7 +1257,7 @@
      "pos": "G",
      "score": -12.9,
      "line": "65 saves / 77 shots",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1282,9 +1282,9 @@
      "name": "Rolands Naglis",
      "country": "latvia",
      "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "line": "0 G, 0 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "LAT"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T01:20:33+00:00"
+ "updated": "2026-12-31T18:12:41+00:00"
 }
