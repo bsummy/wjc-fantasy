@@ -12,125 +12,6 @@
  "locked": true,
  "teams": [
   {
-   "name": "Neil Pierre-Louis",
-   "note": "",
-   "score": 53.7,
-   "players": [
-    {
-     "name": "Caleb Malhotra",
-     "country": "canada",
-     "score": 6.0,
-     "line": "2 G, 3 A in 4 GP",
-     "pos": "F",
-     "live": true,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Chase Reid",
-     "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "USA"
-    },
-    {
-     "name": "Sascha Boumedienne",
-     "country": "sweden",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Oscar Hemming",
-     "country": "finland",
-     "score": 11.0,
-     "line": "4 G, 5 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Goalies (Czechia)",
-     "country": "czechia",
-     "pos": "G",
-     "score": -1.8,
-     "line": "48 saves / 54 shots",
-     "live": true,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Jonah Neuenschwander",
-     "country": "switzerland",
-     "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SUI"
-    },
-    {
-     "name": "Carlos Händel",
-     "country": "germany",
-     "score": 7.5,
-     "line": "0 G, 5 A in 4 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "GER"
-    },
-    {
-     "name": "Adam Nemec",
-     "country": "slovakia",
-     "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Rudolfs Berzkalns",
-     "country": "latvia",
-     "score": 2.5,
-     "line": "1 G, 1 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Nils Sunde",
-     "country": "norway",
-     "score": 1.5,
-     "line": "0 G, 1 A in 4 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: Canada / S: United States / B: Sweden",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Caleb Malhotra",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "U.S. Collegiate Selects",
-     "score": 5,
-     "abbr": ""
-    }
-   ],
-   "rank": 1
-  },
-  {
    "name": "Mark Weinstein",
    "note": "",
    "score": 52.2,
@@ -247,12 +128,131 @@
      "abbr": ""
     }
    ],
+   "rank": 1
+  },
+  {
+   "name": "Neil Pierre-Louis",
+   "note": "",
+   "score": 51.6,
+   "players": [
+    {
+     "name": "Caleb Malhotra",
+     "country": "canada",
+     "score": 6.0,
+     "line": "2 G, 3 A in 4 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": 6.5,
+     "line": "1 G, 3 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "USA"
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": 6.5,
+     "line": "1 G, 3 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Oscar Hemming",
+     "country": "finland",
+     "score": 11.0,
+     "line": "4 G, 5 A in 4 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Goalies (Czechia)",
+     "country": "czechia",
+     "pos": "G",
+     "score": -3.9,
+     "line": "50 saves / 57 shots",
+     "live": true,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": 5.5,
+     "line": "3 G, 1 A in 4 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "SUI"
+    },
+    {
+     "name": "Carlos Händel",
+     "country": "germany",
+     "score": 7.5,
+     "line": "0 G, 5 A in 4 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "GER"
+    },
+    {
+     "name": "Adam Nemec",
+     "country": "slovakia",
+     "score": 3.5,
+     "line": "1 G, 2 A in 4 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": 2.5,
+     "line": "1 G, 1 A in 4 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Nils Sunde",
+     "country": "norway",
+     "score": 1.5,
+     "line": "0 G, 1 A in 4 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Caleb Malhotra",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "U.S. Collegiate Selects",
+     "score": 5,
+     "abbr": ""
+    }
+   ],
    "rank": 2
   },
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 43.2,
+   "score": 41.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -294,8 +294,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -1.8,
-     "line": "48 saves / 54 shots",
+     "score": -3.9,
+     "line": "50 saves / 57 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T23:28:04+00:00"
+ "updated": "2026-12-31T23:33:09+00:00"
 }
