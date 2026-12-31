@@ -371,7 +371,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 37.9,
+   "score": 38.5,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -404,8 +404,8 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": -0.6,
-     "line": "52 saves / 58 shots",
+     "score": 0.0,
+     "line": "54 saves / 60 shots",
      "live": true,
      "abbr": "FIN"
     },
@@ -847,7 +847,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 33.0,
+   "score": 34.5,
    "players": [
     {
      "name": "Landon DuPont",
@@ -879,8 +879,8 @@
     {
      "name": "Max Westergård",
      "country": "finland",
-     "score": 2.0,
-     "line": "0 G, 2 A in 4 GP",
+     "score": 3.5,
+     "line": "1 G, 2 A in 4 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -966,7 +966,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 32.9,
+   "score": 34.4,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -998,8 +998,8 @@
     {
      "name": "Max Westergård",
      "country": "finland",
-     "score": 2.0,
-     "line": "0 G, 2 A in 4 GP",
+     "score": 3.5,
+     "line": "1 G, 2 A in 4 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T20:49:39+00:00"
+ "updated": "2026-12-31T20:54:42+00:00"
 }
