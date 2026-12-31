@@ -133,7 +133,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 48.2,
+   "score": 51.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -165,8 +165,8 @@
     {
      "name": "Matias Vanhanen",
      "country": "finland",
-     "score": 8.5,
-     "line": "1 G, 7 A in 4 GP",
+     "score": 10.0,
+     "line": "2 G, 7 A in 4 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -201,8 +201,8 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -252,7 +252,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 40.8,
+   "score": 42.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -320,8 +320,8 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -371,7 +371,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 37.9,
+   "score": 39.4,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -439,8 +439,8 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -488,9 +488,128 @@
    "rank": 4
   },
   {
+   "name": "Hassaan Inayatali",
+   "note": "",
+   "score": 38.8,
+   "players": [
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": 8.0,
+     "line": "1 G, 4 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": 6.5,
+     "line": "1 G, 3 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "USA"
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": 6.5,
+     "line": "1 G, 3 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Matias Vanhanen",
+     "country": "finland",
+     "score": 10.0,
+     "line": "2 G, 7 A in 4 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": 3.5,
+     "line": "1 G, 2 A in 3 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": -13.2,
+     "line": "91 saves / 106 shots",
+     "live": false,
+     "abbr": "SUI"
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": 2.5,
+     "line": "1 G, 1 A in 3 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
+     "pos": "D",
+     "live": true,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": 2.5,
+     "line": "1 G, 1 A in 4 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Niklas Aaram-Olsen",
+     "country": "norway",
+     "score": 6.0,
+     "line": "2 G, 3 A in 4 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": 0,
+     "abbr": ""
+    }
+   ],
+   "rank": 5
+  },
+  {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 36.7,
+   "score": 38.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -558,8 +677,8 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -604,12 +723,12 @@
      "abbr": ""
     }
    ],
-   "rank": 5
+   "rank": 6
   },
   {
    "name": "David Radke",
    "note": "",
-   "score": 36.2,
+   "score": 37.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -677,8 +796,8 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -723,12 +842,12 @@
      "abbr": ""
     }
    ],
-   "rank": 6
+   "rank": 7
   },
   {
-   "name": "Hassaan Inayatali",
+   "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 35.8,
+   "score": 35.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -749,19 +868,19 @@
      "abbr": "USA"
     },
     {
-     "name": "Sascha Boumedienne",
+     "name": "Theo Stockselius",
      "country": "sweden",
-     "score": 6.5,
+     "score": 4.5,
      "line": "1 G, 3 A in 3 GP",
-     "pos": "D",
+     "pos": "F",
      "live": false,
      "abbr": "SWE"
     },
     {
-     "name": "Matias Vanhanen",
+     "name": "Max Westergård",
      "country": "finland",
-     "score": 8.5,
-     "line": "1 G, 7 A in 4 GP",
+     "score": 3.0,
+     "line": "0 G, 3 A in 4 GP",
      "pos": "F",
      "live": true,
      "abbr": "FIN"
@@ -776,38 +895,38 @@
      "abbr": "CZE"
     },
     {
-     "name": "Goalies (Switzerland)",
+     "name": "Lars Steiner",
      "country": "switzerland",
-     "pos": "G",
-     "score": -13.2,
-     "line": "91 saves / 106 shots",
+     "score": 3.5,
+     "line": "1 G, 2 A in 4 GP",
+     "pos": "F",
      "live": false,
      "abbr": "SUI"
     },
     {
-     "name": "David Lewandowski",
+     "name": "Carlos Händel",
      "country": "germany",
-     "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
-     "pos": "F",
+     "score": 7.5,
+     "line": "0 G, 5 A in 4 GP",
+     "pos": "D",
      "live": false,
      "abbr": "GER"
     },
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
     },
     {
-     "name": "Rudolfs Berzkalns",
+     "name": "Goalies (Latvia)",
      "country": "latvia",
-     "score": 2.5,
-     "line": "1 G, 1 A in 4 GP",
-     "pos": "F",
+     "pos": "G",
+     "score": -13.8,
+     "line": "134 saves / 154 shots",
      "live": false,
      "abbr": "LAT"
     },
@@ -823,14 +942,14 @@
     {
      "name": "Podium prediction",
      "pos": "",
-     "line": "G: Canada / S: United States / B: Sweden",
+     "line": "G: United States / S: Sweden / B: Canada",
      "score": null,
      "abbr": ""
     },
     {
      "name": "MVP pick",
      "pos": "",
-     "line": "Landon DuPont",
+     "line": "Chase Reid",
      "score": null,
      "abbr": ""
     },
@@ -842,7 +961,7 @@
      "abbr": ""
     }
    ],
-   "rank": 7
+   "rank": 8
   },
   {
    "name": "Chris McCorkle",
@@ -961,131 +1080,12 @@
      "abbr": ""
     }
    ],
-   "rank": 8
-  },
-  {
-   "name": "Beckett Hinchsliff",
-   "note": "",
-   "score": 33.7,
-   "players": [
-    {
-     "name": "Landon DuPont",
-     "country": "canada",
-     "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Chase Reid",
-     "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "USA"
-    },
-    {
-     "name": "Theo Stockselius",
-     "country": "sweden",
-     "score": 4.5,
-     "line": "1 G, 3 A in 3 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Max Westergård",
-     "country": "finland",
-     "score": 3.0,
-     "line": "0 G, 3 A in 4 GP",
-     "pos": "F",
-     "live": true,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Adam Benák",
-     "country": "czechia",
-     "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Lars Steiner",
-     "country": "switzerland",
-     "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SUI"
-    },
-    {
-     "name": "Carlos Händel",
-     "country": "germany",
-     "score": 7.5,
-     "line": "0 G, 5 A in 4 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
-     "pos": "D",
-     "live": true,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Goalies (Latvia)",
-     "country": "latvia",
-     "pos": "G",
-     "score": -13.8,
-     "line": "134 saves / 154 shots",
-     "live": false,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Niklas Aaram-Olsen",
-     "country": "norway",
-     "score": 6.0,
-     "line": "2 G, 3 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: United States / S: Sweden / B: Canada",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Chase Reid",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "Frölunda HC",
-     "score": 0,
-     "abbr": ""
-    }
-   ],
    "rank": 9
   },
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 26.8,
+   "score": 28.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1153,8 +1153,8 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 18.3,
+   "score": 19.8,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1272,8 +1272,8 @@
     {
      "name": "Luka Radivojevič",
      "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
      "live": true,
      "abbr": "SVK"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T22:00:21+00:00"
+ "updated": "2026-12-31T22:05:24+00:00"
 }
