@@ -217,7 +217,7 @@ def build(teams, preds, medals):
         if pred:
             podium = {m: pred[m] for m in ("gold", "silver", "bronze")}
             pick = " / ".join(f"{m[0].upper()}: {c.replace('-', ' ').title()}" for m, c in podium.items())
-            players.append({"name": "Podium prediction", "pos": "", "line": pick, "score": score_podium(podium, medals) if medals else None})
+            players.append({"name": "Podium prediction", "pos": "", "line": pick, "score": score_podium(podium, medals) if medals and medals.get("gold") else None})
             if pred["mvp"]:
                 hit = bool(medals and medals.get("mvp") and clean(medals["mvp"]) == clean(pred["mvp"]))
                 players.append({"name": "MVP pick", "pos": "", "line": pred["mvp"], "score": (MVP_BONUS if hit else 0) if medals and medals.get("mvp") else None})

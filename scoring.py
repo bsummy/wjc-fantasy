@@ -27,7 +27,7 @@ RULES_TEXT = [
 
 def score_podium(pred, result):
     """pred/result: {"gold": country, "silver": ..., "bronze": ...}"""
-    medalists = set(result.values())
+    medalists = {result.get(m) for m in ("gold", "silver", "bronze")} - {None}
     total = 0
     for medal, country in pred.items():
         if country in medalists:
