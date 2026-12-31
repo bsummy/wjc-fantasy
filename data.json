@@ -20,9 +20,9 @@
      "name": "Caleb Malhotra",
      "country": "canada",
      "score": 6.0,
-     "line": "2 G, 3 A in 3 GP",
+     "line": "2 G, 3 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -58,7 +58,7 @@
      "pos": "G",
      "score": -1.2,
      "line": "41 saves / 46 shots",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -139,9 +139,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -258,9 +258,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -296,7 +296,7 @@
      "pos": "G",
      "score": -1.2,
      "line": "41 saves / 46 shots",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -377,9 +377,9 @@
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 4.5,
-     "line": "0 G, 3 A in 3 GP",
+     "line": "0 G, 3 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -413,9 +413,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "line": "1 G, 2 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -496,9 +496,9 @@
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 4.5,
-     "line": "0 G, 3 A in 3 GP",
+     "line": "0 G, 3 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -532,9 +532,9 @@
      "name": "Adam Novotný",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
+     "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -615,9 +615,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -651,9 +651,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "line": "1 G, 2 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -734,9 +734,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -770,9 +770,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "line": "1 G, 2 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -853,9 +853,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -889,9 +889,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "line": "1 G, 2 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -972,9 +972,9 @@
      "name": "Daxon Rudolph",
      "country": "canada",
      "score": 4.5,
-     "line": "0 G, 3 A in 3 GP",
+     "line": "0 G, 3 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1008,9 +1008,9 @@
      "name": "Václav Nestrašil",
      "country": "czechia",
      "score": 5.5,
-     "line": "3 G, 1 A in 2 GP",
+     "line": "3 G, 1 A in 3 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1091,9 +1091,9 @@
      "name": "Landon DuPont",
      "country": "canada",
      "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1127,9 +1127,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
+     "line": "1 G, 2 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1210,9 +1210,9 @@
      "name": "Cole Reschny",
      "country": "canada",
      "score": 5.5,
-     "line": "1 G, 4 A in 3 GP",
+     "line": "1 G, 4 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CAN"
     },
     {
@@ -1246,9 +1246,9 @@
      "name": "Václav Nestrašil",
      "country": "czechia",
      "score": 7.0,
-     "line": "4 G, 1 A in 3 GP",
+     "line": "4 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T23:07:40+00:00"
+ "updated": "2026-12-31T23:12:46+00:00"
 }
