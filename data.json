@@ -49,7 +49,7 @@
      "score": 11.0,
      "line": "4 G, 5 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -85,7 +85,7 @@
      "score": 3.5,
      "line": "1 G, 2 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -168,7 +168,7 @@
      "score": 11.0,
      "line": "2 G, 8 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -204,7 +204,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -287,7 +287,7 @@
      "score": 4.5,
      "line": "0 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -323,7 +323,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -406,7 +406,7 @@
      "pos": "G",
      "score": 0.3,
      "line": "73 saves / 81 shots",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -442,7 +442,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -525,7 +525,7 @@
      "score": 11.0,
      "line": "4 G, 5 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -561,7 +561,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -644,7 +644,7 @@
      "score": 11.0,
      "line": "2 G, 8 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -680,7 +680,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -763,7 +763,7 @@
      "score": 4.5,
      "line": "0 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -799,7 +799,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -882,7 +882,7 @@
      "score": 4.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -918,7 +918,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -1001,7 +1001,7 @@
      "score": 4.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -1037,7 +1037,7 @@
      "score": 3.5,
      "line": "1 G, 1 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -1120,7 +1120,7 @@
      "score": 4.5,
      "line": "0 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -1156,7 +1156,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -1239,7 +1239,7 @@
      "score": 4.5,
      "line": "0 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "FIN"
     },
     {
@@ -1275,7 +1275,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SVK"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T22:57:30+00:00"
+ "updated": "2026-12-31T23:07:40+00:00"
 }
