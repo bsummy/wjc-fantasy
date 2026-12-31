@@ -19,6 +19,9 @@
   .muted { color: #777; font-size: 13px; }
   .live { color: #c8102e; font-size: 12px; font-weight: 600; white-space: nowrap; }
   details { margin-top: 24px; }
+  .award { position: relative; display: inline-block; margin-left: 4px; cursor: default; }
+  .award::after { content: attr(data-tip); position: absolute; bottom: 125%; left: 50%; transform: translateX(-50%); background: #222; color: #fff; font-size: 12px; font-weight: 600; padding: 3px 7px; border-radius: 4px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .12s; }
+  .award:hover::after, .award:focus::after { opacity: 1; }
   @media (prefers-color-scheme: dark) {
     body { background: #181818; color: #e6e6e6; }
     th, td { border-color: #333; } tr.team:hover { background: #242424; } tr.detail td { background: #1f1f1f; }
@@ -42,6 +45,13 @@ const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSds2XRqFLsa7-uIg8zcIUsVVK
 // Scores live on the "data" branch so updating them does not rebuild the site.
 const DATA = "https://raw.githubusercontent.com/bsummy/wjc-fantasy/data/data.json";
 let allOpen = false;
+// Past years: a crown for the champion, poop for last place. Hover (or tap) shows the year.
+const AWARDS = {
+  "Joey Verkerke": [["👑", "2026 champion"]],
+  "Neil Pierre-Louis": [["👑", "2025 champion"], ["💩", "2026 last place"]],
+  "Hassaan Inayatali": [["💩", "2025 last place"]],
+};
+const awards = name => (AWARDS[name] || []).map(([icon, tip]) => `<span class="award" tabindex="0" data-tip="${esc(tip)}" aria-label="${esc(tip)}">${icon}</span>`).join("");
 
 function render(d) {
   document.getElementById("rules").innerHTML = d.rules.map(r => `<li>${esc(r)}</li>`).join("");
@@ -58,7 +68,7 @@ function render(d) {
   tb.innerHTML = d.teams.map(t => {
     const rows = t.players.map(p => `<tr><td class="muted">${esc(p.abbr || "")}</td><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span>${p.live ? ' <span class="live">● Live</span>' : ""}</td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("");
     const live = t.players.filter(p => p.live).length;
-    return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}${t.note ? "*" : ""}${live ? ` <span class="live">● ${live} playing now</span>` : ""}</td><td class="n">${t.score}</td></tr>` +
+    return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}${t.note ? "*" : ""}${awards(t.name)}${live ? ` <span class="live">● ${live} playing now</span>` : ""}</td><td class="n">${t.score}</td></tr>` +
       (allOpen || open.has(t.name) ? `<tr class="detail"><td colspan="3"><table>${rows}</table></td></tr>` : "");
   }).join("");
   const notes = d.teams.filter(t => t.note).map(t => `<p>* ${esc(t.name)}: ${esc(t.note)}</p>`).join("");
