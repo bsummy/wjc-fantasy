@@ -488,125 +488,6 @@
    "rank": 4
   },
   {
-   "name": "Hassaan Inayatali",
-   "note": "",
-   "score": 36.1,
-   "players": [
-    {
-     "name": "Landon DuPont",
-     "country": "canada",
-     "score": 8.0,
-     "line": "1 G, 4 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Chase Reid",
-     "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "USA"
-    },
-    {
-     "name": "Sascha Boumedienne",
-     "country": "sweden",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Matias Vanhanen",
-     "country": "finland",
-     "score": 8.5,
-     "line": "1 G, 7 A in 3 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Adam Benák",
-     "country": "czechia",
-     "score": 3.5,
-     "line": "1 G, 2 A in 3 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Goalies (Switzerland)",
-     "country": "switzerland",
-     "pos": "G",
-     "score": -12.9,
-     "line": "65 saves / 77 shots",
-     "live": true,
-     "abbr": "SUI"
-    },
-    {
-     "name": "David Lewandowski",
-     "country": "germany",
-     "score": 2.5,
-     "line": "1 G, 1 A in 3 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "GER"
-    },
-    {
-     "name": "Luka Radivojevič",
-     "country": "slovakia",
-     "score": 5.0,
-     "line": "1 G, 2 A in 3 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Rudolfs Berzkalns",
-     "country": "latvia",
-     "score": 2.5,
-     "line": "1 G, 1 A in 4 GP",
-     "pos": "F",
-     "live": true,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Niklas Aaram-Olsen",
-     "country": "norway",
-     "score": 6.0,
-     "line": "2 G, 3 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: Canada / S: United States / B: Sweden",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Landon DuPont",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "Frölunda HC",
-     "score": null,
-     "abbr": ""
-    }
-   ],
-   "rank": 5
-  },
-  {
    "name": "David Radke",
    "note": "",
    "score": 35.8,
@@ -723,7 +604,7 @@
      "abbr": ""
     }
    ],
-   "rank": 6
+   "rank": 5
   },
   {
    "name": "Paul Fischer",
@@ -831,6 +712,125 @@
      "name": "MVP pick",
      "pos": "",
      "line": "Jack Ivankovic",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "Frölunda HC",
+     "score": null,
+     "abbr": ""
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Hassaan Inayatali",
+   "note": "",
+   "score": 33.7,
+   "players": [
+    {
+     "name": "Landon DuPont",
+     "country": "canada",
+     "score": 8.0,
+     "line": "1 G, 4 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Chase Reid",
+     "country": "united-states",
+     "score": 6.5,
+     "line": "1 G, 3 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "USA"
+    },
+    {
+     "name": "Sascha Boumedienne",
+     "country": "sweden",
+     "score": 6.5,
+     "line": "1 G, 3 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Matias Vanhanen",
+     "country": "finland",
+     "score": 8.5,
+     "line": "1 G, 7 A in 3 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Adam Benák",
+     "country": "czechia",
+     "score": 3.5,
+     "line": "1 G, 2 A in 3 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Goalies (Switzerland)",
+     "country": "switzerland",
+     "pos": "G",
+     "score": -15.3,
+     "line": "66 saves / 79 shots",
+     "live": true,
+     "abbr": "SUI"
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": 2.5,
+     "line": "1 G, 1 A in 3 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "GER"
+    },
+    {
+     "name": "Luka Radivojevič",
+     "country": "slovakia",
+     "score": 5.0,
+     "line": "1 G, 2 A in 3 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Rudolfs Berzkalns",
+     "country": "latvia",
+     "score": 2.5,
+     "line": "1 G, 1 A in 4 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Niklas Aaram-Olsen",
+     "country": "norway",
+     "score": 6.0,
+     "line": "2 G, 3 A in 4 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: United States / B: Sweden",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Landon DuPont",
      "score": null,
      "abbr": ""
     },
@@ -1085,7 +1085,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 22.1,
+   "score": 19.7,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1136,8 +1136,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -12.9,
-     "line": "65 saves / 77 shots",
+     "score": -15.3,
+     "line": "66 saves / 79 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 18.6,
+   "score": 16.2,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1255,8 +1255,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -12.9,
-     "line": "65 saves / 77 shots",
+     "score": -15.3,
+     "line": "66 saves / 79 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T18:22:49+00:00"
+ "updated": "2026-12-31T18:27:54+00:00"
 }
