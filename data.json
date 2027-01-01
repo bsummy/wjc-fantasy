@@ -14,7 +14,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 55.2,
+   "score": 57.9,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -28,19 +28,19 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 8.0,
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -56,8 +56,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -1.8,
-     "line": "84 saves / 94 shots",
+     "score": -0.6,
+     "line": "88 saves / 98 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -133,7 +133,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 52.2,
+   "score": 49.5,
    "players": [
     {
      "name": "Landon DuPont",
@@ -148,18 +148,18 @@
      "name": "Ethan Wyttenbach",
      "country": "united-states",
      "score": 7.0,
-     "line": "2 G, 4 A in 3 GP",
+     "line": "2 G, 4 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -3.3,
-     "line": "61 saves / 69 shots",
-     "live": false,
+     "score": -6.0,
+     "line": "61 saves / 70 shots",
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -252,7 +252,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 43.2,
+   "score": 45.9,
    "players": [
     {
      "name": "Landon DuPont",
@@ -266,19 +266,19 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 8.0,
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Eddie Genborg",
      "country": "sweden",
      "score": 5.5,
-     "line": "3 G, 1 A in 3 GP",
+     "line": "3 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -294,8 +294,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -1.8,
-     "line": "84 saves / 94 shots",
+     "score": -0.6,
+     "line": "88 saves / 98 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -371,7 +371,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 40.3,
+   "score": 41.8,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -385,19 +385,19 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 8.0,
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Eric Nilson",
      "country": "sweden",
      "score": 4.5,
-     "line": "1 G, 3 A in 3 GP",
+     "line": "1 G, 3 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -490,7 +490,7 @@
   {
    "name": "David Radke",
    "note": "",
-   "score": 40.2,
+   "score": 41.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -504,19 +504,19 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 8.0,
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -609,7 +609,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 39.8,
+   "score": 41.3,
    "players": [
     {
      "name": "Landon DuPont",
@@ -623,19 +623,19 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 8.0,
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -728,7 +728,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 39.7,
+   "score": 38.5,
    "players": [
     {
      "name": "Landon DuPont",
@@ -742,19 +742,19 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 8.0,
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -3.3,
-     "line": "61 saves / 69 shots",
-     "live": false,
+     "score": -6.0,
+     "line": "61 saves / 70 shots",
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -847,7 +847,7 @@
   {
    "name": "Beckett Hinchsliff",
    "note": "",
-   "score": 36.7,
+   "score": 38.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -861,19 +861,19 @@
     {
      "name": "Chase Reid",
      "country": "united-states",
-     "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "score": 8.0,
+     "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Theo Stockselius",
      "country": "sweden",
      "score": 4.5,
-     "line": "1 G, 3 A in 3 GP",
+     "line": "1 G, 3 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -966,7 +966,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 35.4,
+   "score": 32.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -981,9 +981,9 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": 2.4,
-     "line": "71 saves / 78 shots",
-     "live": false,
+     "score": -0.3,
+     "line": "71 saves / 79 shots",
+     "live": true,
      "abbr": "USA"
     },
     {
@@ -1100,18 +1100,18 @@
      "name": "Wyatt Cullen",
      "country": "united-states",
      "score": 4.0,
-     "line": "2 G, 1 A in 3 GP",
+     "line": "2 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 3 GP",
+     "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1219,18 +1219,18 @@
      "name": "Tommy Bleyl",
      "country": "united-states",
      "score": 5.0,
-     "line": "1 G, 2 A in 3 GP",
+     "line": "1 G, 2 A in 4 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "USA"
     },
     {
      "name": "Milton Gästrin",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 3 GP",
+     "line": "0 G, 0 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2027-01-01T01:40:10+00:00"
+ "updated": "2027-01-01T01:45:16+00:00"
 }
