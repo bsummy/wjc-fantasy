@@ -31,7 +31,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -40,7 +40,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -150,7 +150,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -159,7 +159,7 @@
      "score": 5.5,
      "line": "3 G, 1 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -269,7 +269,7 @@
      "score": 9.5,
      "line": "3 G, 5 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -278,7 +278,7 @@
      "pos": "G",
      "score": -13.8,
      "line": "80 saves / 94 shots",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -371,7 +371,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 43.5,
+   "score": 43.8,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -386,9 +386,9 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": 10.5,
-     "line": "116 saves / 125 shots",
-     "live": true,
+     "score": 10.8,
+     "line": "117 saves / 126 shots",
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -507,7 +507,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -516,7 +516,7 @@
      "score": 4.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -626,7 +626,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -635,7 +635,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -745,7 +745,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -754,7 +754,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -864,7 +864,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -873,7 +873,7 @@
      "score": 4.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -983,7 +983,7 @@
      "score": 5.0,
      "line": "2 G, 2 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -992,7 +992,7 @@
      "score": 6.5,
      "line": "1 G, 3 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -1102,7 +1102,7 @@
      "score": 8.0,
      "line": "1 G, 4 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -1111,7 +1111,7 @@
      "pos": "G",
      "score": -13.8,
      "line": "80 saves / 94 shots",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -1221,7 +1221,7 @@
      "score": 5.0,
      "line": "1 G, 2 A in 4 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "USA"
     },
     {
@@ -1230,7 +1230,7 @@
      "score": 0.0,
      "line": "0 G, 0 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "SWE"
     },
     {
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2027-01-01T04:16:54+00:00"
+ "updated": "2027-01-01T04:21:57+00:00"
 }
