@@ -19,6 +19,7 @@
   .muted { color: #777; font-size: 13px; }
   .live { color: #c8102e; font-size: 12px; font-weight: 600; white-space: nowrap; }
   details { margin-top: 24px; }
+  tr.best td { border-top: 2px solid #999; font-style: italic; }
   .award { position: relative; display: inline-block; margin-left: 4px; cursor: default; }
   .award::after { content: attr(data-tip); position: absolute; bottom: 125%; left: 50%; transform: translateX(-50%); background: #222; color: #fff; font-size: 12px; font-weight: 600; padding: 3px 7px; border-radius: 4px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .12s; }
   .award:hover::after, .award:focus::after { opacity: 1; }
@@ -65,12 +66,14 @@ function render(d) {
   }
   expand.textContent = allOpen ? "Hide rosters" : "Show all rosters";
   const tb = document.querySelector("#board tbody");
+  const roster = t => `<tr class="detail"><td colspan="3"><table>${t.players.map(p => `<tr><td class="muted">${esc(p.abbr || "")}</td><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span>${p.live ? ' <span class="live">● Live</span>' : ""}</td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("")}</table></td></tr>`;
+  // Hypothetical best roster so far goes last, unranked.
+  const best = d.best ? `<tr class="team best" data-t="__best"><td class="n">–</td><td>${esc(d.best.name)} <span class="muted">best picks so far</span></td><td class="n">${d.best.score}</td></tr>` + (allOpen || open.has("__best") ? roster(d.best) : "") : "";
   tb.innerHTML = d.teams.map(t => {
-    const rows = t.players.map(p => `<tr><td class="muted">${esc(p.abbr || "")}</td><td>${esc(p.name)} <span class="muted">${esc(p.pos || "")}</span>${p.live ? ' <span class="live">● Live</span>' : ""}</td><td class="muted">${esc(p.line)}</td><td class="n">${fmt(p.score)}</td></tr>`).join("");
     const live = t.players.filter(p => p.live).length;
     return `<tr class="team" data-t="${esc(t.name)}"><td class="n">${t.rank}</td><td>${esc(t.name)}${t.note ? "*" : ""}${awards(t.name)}${live ? ` <span class="live">● ${live} playing now</span>` : ""}</td><td class="n">${t.score}</td></tr>` +
-      (allOpen || open.has(t.name) ? `<tr class="detail"><td colspan="3"><table>${rows}</table></td></tr>` : "");
-  }).join("");
+      (allOpen || open.has(t.name) ? roster(t) : "");
+  }).join("") + best;
   const notes = d.teams.filter(t => t.note).map(t => `<p>* ${esc(t.name)}: ${esc(t.note)}</p>`).join("");
   document.getElementById("notes").innerHTML = notes && `<b>NOTE</b>${notes}`;
   document.getElementById("status").textContent = d.updated

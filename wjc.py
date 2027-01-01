@@ -7,6 +7,7 @@ import io
 import tempfile
 import time
 import unicodedata
+from itertools import combinations
 from datetime import datetime, timezone
 
 import requests
@@ -237,6 +238,64 @@ def build(teams, preds, medals):
     return out
 
 
+def best_roster(skaters, goalies, medals=None):
+    """The highest-scoring legal roster so far: 5 forwards + 4 defensemen + 1 goalie country, every country once,
+    plus every bonus pick that is already decided, made perfectly (exact podium, the MVP, the Spengler winner)."""
+    if not skaters:
+        return None
+    best_f, best_d = {}, {}
+    for s in skaters:
+        pts, pos = score_skater(s)
+        slot = best_d if pos == "D" else best_f
+        c = s["competitor-seo-identifier"]
+        if c not in slot or pts > slot[c][0]:
+            slot[c] = (pts, s)
+    g_pts = {c: sum(score_goalie(g) for g in goalies if g["competitor-seo-identifier"] == c) for c in COUNTRIES}
+    best = None
+    for gc in COUNTRIES:
+        rest = [c for c in COUNTRIES if c != gc]
+        for ds in combinations(rest, 4):
+            fs = [c for c in rest if c not in ds]
+            if any(c not in best_f for c in fs) or any(c not in best_d for c in ds):
+                continue
+            total = g_pts[gc] + sum(best_f[c][0] for c in fs) + sum(best_d[c][0] for c in ds)
+            if best is None or total > best[0]:
+                best = (total, gc, fs, ds)
+    if best is None:
+        return None
+    total, gc, fs, ds = best
+    players = []
+    for c, (pts, s) in [(c, best_f[c]) for c in fs] + [(c, best_d[c]) for c in ds]:
+        players.append({
+            "name": f"{s['firstName']} {s['lastName']}".strip(), "country": c, "pos": score_skater(s)[1],
+            "score": round(pts, 2), "live": s["live"],
+            "line": f"{s.get('goals') or 0} G, {s.get('assists') or 0} A in {s.get('gamesPlayed') or 0} GP",
+        })
+    gs = [g for g in goalies if g["competitor-seo-identifier"] == gc]
+    players.append({
+        "name": f"Goalies ({gc.replace('-', ' ').title()})", "country": gc, "pos": "G", "score": round(g_pts[gc], 2),
+        "live": any(s["live"] for s in skaters if s["competitor-seo-identifier"] == gc),
+        "line": f"{int(sum(float(g.get('saves') or 0) for g in gs))} saves / {int(sum(float(g.get('shotsAgainst') or 0) for g in gs))} shots",
+    })
+    order = list(COUNTRIES)
+    players.sort(key=lambda p: order.index(p["country"]))
+    for p in players:
+        p["abbr"] = COUNTRIES[p["country"]]
+    # Bonus picks: full marks once decided, pending until then.
+    m = medals or {}
+    podium = {k: m.get(k) for k in ("gold", "silver", "bronze")}
+    decided = bool(m.get("gold"))
+    players.append({"name": "Podium prediction", "pos": "", "abbr": "",
+                    "line": " / ".join(f"{k[0].upper()}: {c.replace('-', ' ').title()}" for k, c in podium.items()) if decided else "after the medal games",
+                    "score": score_podium(podium, podium) if decided else None})
+    players.append({"name": "MVP pick", "pos": "", "abbr": "", "line": m.get("mvp") or "after the final",
+                    "score": MVP_BONUS if m.get("mvp") else None})
+    players.append({"name": "Spengler Cup pick", "pos": "", "abbr": "", "line": m.get("spengler") or "after the final",
+                    "score": SPENGLER_BONUS if m.get("spengler") else None})
+    total += sum(p["score"] or 0 for p in players[-3:])
+    return {"name": "Best possible roster", "score": round(total, 2), "players": players}
+
+
 def fetch_responses():
     if not RESPONSES_CSV_URL:
         return None
@@ -269,6 +328,7 @@ if __name__ == "__main__":
                 if p["score"] is None and skaters:
                     print(f"{t['name']}: no match for {p['name']} ({p['country']})")
         data["teams"] = build(teams, *load_podium())
+        data["best"] = best_roster(skaters, goalies, load_podium()[1])
 
     old = {}
     if os.path.exists(OUT):
