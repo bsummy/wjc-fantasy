@@ -14,7 +14,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 55.5,
+   "score": 53.7,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -56,8 +56,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.0,
-     "line": "72 saves / 80 shots",
+     "score": -1.8,
+     "line": "75 saves / 84 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -252,7 +252,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 45.0,
+   "score": 43.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -294,8 +294,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.0,
-     "line": "72 saves / 80 shots",
+     "score": -1.8,
+     "line": "75 saves / 84 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -1204,13 +1204,13 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 21.3,
+   "score": 22.3,
    "players": [
     {
      "name": "Cole Reschny",
      "country": "canada",
-     "score": 5.5,
-     "line": "1 G, 4 A in 4 GP",
+     "score": 6.5,
+     "line": "1 G, 5 A in 4 GP",
      "pos": "F",
      "live": true,
      "abbr": "CAN"
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2027-01-01T00:44:15+00:00"
+ "updated": "2027-01-01T00:49:20+00:00"
 }
