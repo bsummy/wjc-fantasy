@@ -133,7 +133,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 51.0,
+   "score": 51.6,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -175,8 +175,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -4.5,
-     "line": "57 saves / 65 shots",
+     "score": -3.9,
+     "line": "59 saves / 67 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -252,7 +252,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 40.5,
+   "score": 41.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -294,8 +294,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -4.5,
-     "line": "57 saves / 65 shots",
+     "score": -3.9,
+     "line": "59 saves / 67 shots",
      "live": true,
      "abbr": "CZE"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2026-12-31T23:48:24+00:00"
+ "updated": "2027-01-01T00:13:46+00:00"
 }
