@@ -1321,5 +1321,122 @@
    "rank": 11
   }
  ],
- "updated": "2027-01-01T04:21:57+00:00"
+ "best": {
+  "name": "Best possible roster",
+  "score": 84.3,
+  "players": [
+   {
+    "name": "Maddox Schultz",
+    "country": "canada",
+    "pos": "F",
+    "score": 8.5,
+    "live": false,
+    "line": "5 G, 1 A in 4 GP",
+    "abbr": "CAN"
+   },
+   {
+    "name": "Goalies (United States)",
+    "country": "united-states",
+    "pos": "G",
+    "score": 10.8,
+    "live": false,
+    "line": "117 saves / 126 shots",
+    "abbr": "USA"
+   },
+   {
+    "name": "Sascha Boumedienne",
+    "country": "sweden",
+    "pos": "D",
+    "score": 6.5,
+    "live": false,
+    "line": "1 G, 3 A in 4 GP",
+    "abbr": "SWE"
+   },
+   {
+    "name": "Matias Vanhanen",
+    "country": "finland",
+    "pos": "F",
+    "score": 11.0,
+    "live": false,
+    "line": "2 G, 8 A in 4 GP",
+    "abbr": "FIN"
+   },
+   {
+    "name": "Vojtech Cihar",
+    "country": "czechia",
+    "pos": "F",
+    "score": 8.0,
+    "live": false,
+    "line": "2 G, 5 A in 4 GP",
+    "abbr": "CZE"
+   },
+   {
+    "name": "Nik Lehmann",
+    "country": "switzerland",
+    "pos": "D",
+    "score": 10.0,
+    "live": false,
+    "line": "2 G, 4 A in 4 GP",
+    "abbr": "SUI"
+   },
+   {
+    "name": "Carlos Handel",
+    "country": "germany",
+    "pos": "D",
+    "score": 7.5,
+    "live": false,
+    "line": "0 G, 5 A in 4 GP",
+    "abbr": "GER"
+   },
+   {
+    "name": "Luka Radivojevic",
+    "country": "slovakia",
+    "pos": "D",
+    "score": 6.5,
+    "live": false,
+    "line": "1 G, 3 A in 4 GP",
+    "abbr": "SVK"
+   },
+   {
+    "name": "Karlis Tamenieks",
+    "country": "latvia",
+    "pos": "F",
+    "score": 4.5,
+    "live": false,
+    "line": "3 G, 0 A in 4 GP",
+    "abbr": "LAT"
+   },
+   {
+    "name": "Niklas Aaram-Olsen",
+    "country": "norway",
+    "pos": "F",
+    "score": 6.0,
+    "live": false,
+    "line": "2 G, 3 A in 4 GP",
+    "abbr": "NOR"
+   },
+   {
+    "name": "Podium prediction",
+    "pos": "",
+    "abbr": "",
+    "line": "after the medal games",
+    "score": null
+   },
+   {
+    "name": "MVP pick",
+    "pos": "",
+    "abbr": "",
+    "line": "after the final",
+    "score": null
+   },
+   {
+    "name": "Spengler Cup pick",
+    "pos": "",
+    "abbr": "",
+    "line": "U.S. Collegiate Selects",
+    "score": 5
+   }
+  ]
+ },
+ "updated": "2027-01-01T05:13:11+00:00"
 }
