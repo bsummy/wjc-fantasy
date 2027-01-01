@@ -293,7 +293,7 @@ def best_roster(skaters, goalies, medals=None):
     players.append({"name": "Spengler Cup pick", "pos": "", "abbr": "", "line": m.get("spengler") or "after the final",
                     "score": SPENGLER_BONUS if m.get("spengler") else None})
     total += sum(p["score"] or 0 for p in players[-3:])
-    return {"name": "Best possible roster", "score": round(total, 2), "players": players}
+    return {"name": "The Wagon", "score": round(total, 2), "players": players}
 
 
 def fetch_responses():
