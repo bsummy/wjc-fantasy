@@ -133,7 +133,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 49.5,
+   "score": 49.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -157,8 +157,8 @@
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -6.0,
-     "line": "61 saves / 70 shots",
+     "score": -5.7,
+     "line": "62 saves / 71 shots",
      "live": true,
      "abbr": "SWE"
     },
@@ -728,7 +728,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 38.5,
+   "score": 38.8,
    "players": [
     {
      "name": "Landon DuPont",
@@ -752,8 +752,8 @@
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -6.0,
-     "line": "61 saves / 70 shots",
+     "score": -5.7,
+     "line": "62 saves / 71 shots",
      "live": true,
      "abbr": "SWE"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 33.9,
+   "score": 34.2,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -981,8 +981,8 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": 0.9,
-     "line": "75 saves / 83 shots",
+     "score": 1.2,
+     "line": "76 saves / 84 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2027-01-01T01:50:21+00:00"
+ "updated": "2027-01-01T01:55:26+00:00"
 }
