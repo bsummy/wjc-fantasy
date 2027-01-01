@@ -14,7 +14,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 57.9,
+   "score": 58.2,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -56,8 +56,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.6,
-     "line": "88 saves / 98 shots",
+     "score": -0.3,
+     "line": "89 saves / 99 shots",
      "live": false,
      "abbr": "CZE"
     },
@@ -252,7 +252,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 45.9,
+   "score": 46.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -294,8 +294,8 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.6,
-     "line": "88 saves / 98 shots",
+     "score": -0.3,
+     "line": "89 saves / 99 shots",
      "live": false,
      "abbr": "CZE"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Chris McCorkle",
    "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 36.6,
+   "score": 36.9,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -981,8 +981,8 @@
      "name": "Goalies (United States)",
      "country": "united-states",
      "pos": "G",
-     "score": 3.6,
-     "line": "93 saves / 102 shots",
+     "score": 3.9,
+     "line": "94 saves / 103 shots",
      "live": true,
      "abbr": "USA"
     },
@@ -1321,5 +1321,5 @@
    "rank": 11
   }
  ],
- "updated": "2027-01-01T02:51:33+00:00"
+ "updated": "2027-01-01T02:56:38+00:00"
 }
