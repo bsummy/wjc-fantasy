@@ -14,7 +14,7 @@
   {
    "name": "Neil Pierre-Louis",
    "note": "",
-   "score": 64.2,
+   "score": 64.5,
    "players": [
     {
      "name": "Caleb Malhotra",
@@ -38,9 +38,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 4 GP",
+     "line": "1 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -56,9 +56,9 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.3,
-     "line": "89 saves / 99 shots",
-     "live": false,
+     "score": -0.0,
+     "line": "90 saves / 100 shots",
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -159,7 +159,7 @@
      "pos": "G",
      "score": -13.8,
      "line": "80 saves / 94 shots",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -175,9 +175,9 @@
      "name": "Vladimir Dravecky",
      "country": "czechia",
      "score": 3.0,
-     "line": "0 G, 2 A in 2 GP",
+     "line": "0 G, 2 A in 3 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -252,7 +252,7 @@
   {
    "name": "Bennett Summy",
    "note": "",
-   "score": 50.7,
+   "score": 51.0,
    "players": [
     {
      "name": "Landon DuPont",
@@ -276,9 +276,9 @@
      "name": "Eddie Genborg",
      "country": "sweden",
      "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
+     "line": "3 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -294,9 +294,9 @@
      "name": "Goalies (Czechia)",
      "country": "czechia",
      "pos": "G",
-     "score": -0.3,
-     "line": "89 saves / 99 shots",
-     "live": false,
+     "score": -0.0,
+     "line": "90 saves / 100 shots",
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -395,9 +395,9 @@
      "name": "Axel Elofsson",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
+     "line": "0 G, 0 A in 2 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -413,9 +413,9 @@
      "name": "Václav Nestrašil",
      "country": "czechia",
      "score": 5.5,
-     "line": "3 G, 1 A in 3 GP",
+     "line": "3 G, 1 A in 4 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -514,9 +514,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 4 GP",
+     "line": "1 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -532,9 +532,9 @@
      "name": "Adam Novotný",
      "country": "czechia",
      "score": 2.5,
-     "line": "1 G, 1 A in 4 GP",
+     "line": "1 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -633,9 +633,9 @@
      "name": "Eric Nilson",
      "country": "sweden",
      "score": 4.5,
-     "line": "1 G, 3 A in 4 GP",
+     "line": "1 G, 3 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -651,9 +651,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
+     "line": "1 G, 2 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -752,9 +752,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 4 GP",
+     "line": "1 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -770,9 +770,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
+     "line": "1 G, 2 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -871,9 +871,9 @@
      "name": "Theo Stockselius",
      "country": "sweden",
      "score": 4.5,
-     "line": "1 G, 3 A in 4 GP",
+     "line": "1 G, 3 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -889,9 +889,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
+     "line": "1 G, 2 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -992,7 +992,7 @@
      "pos": "G",
      "score": -13.8,
      "line": "80 saves / 94 shots",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1008,9 +1008,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
+     "line": "1 G, 2 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1109,9 +1109,9 @@
      "name": "Sascha Boumedienne",
      "country": "sweden",
      "score": 6.5,
-     "line": "1 G, 3 A in 4 GP",
+     "line": "1 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1127,9 +1127,9 @@
      "name": "Adam Benák",
      "country": "czechia",
      "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
+     "line": "1 G, 2 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1228,9 +1228,9 @@
      "name": "Milton Gästrin",
      "country": "sweden",
      "score": 0.0,
-     "line": "0 G, 0 A in 4 GP",
+     "line": "0 G, 0 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SWE"
     },
     {
@@ -1246,9 +1246,9 @@
      "name": "Václav Nestrašil",
      "country": "czechia",
      "score": 7.0,
-     "line": "4 G, 1 A in 4 GP",
+     "line": "4 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "CZE"
     },
     {
@@ -1348,8 +1348,8 @@
     "country": "sweden",
     "pos": "D",
     "score": 6.5,
-    "live": false,
-    "line": "1 G, 3 A in 4 GP",
+    "live": true,
+    "line": "1 G, 3 A in 5 GP",
     "abbr": "SWE"
    },
    {
@@ -1366,8 +1366,8 @@
     "country": "czechia",
     "pos": "F",
     "score": 8.0,
-    "live": false,
-    "line": "2 G, 5 A in 4 GP",
+    "live": true,
+    "line": "2 G, 5 A in 5 GP",
     "abbr": "CZE"
    },
    {
@@ -1438,5 +1438,5 @@
    }
   ]
  },
- "updated": "2027-01-02T20:37:34+00:00"
+ "updated": "2027-01-02T20:42:40+00:00"
 }
