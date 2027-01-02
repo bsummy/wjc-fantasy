@@ -47,9 +47,9 @@
      "name": "Oscar Hemming",
      "country": "finland",
      "score": 11.0,
-     "line": "4 G, 5 A in 4 GP",
+     "line": "4 G, 5 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -65,9 +65,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
+     "line": "3 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -166,9 +166,9 @@
      "name": "Matias Vanhanen",
      "country": "finland",
      "score": 11.0,
-     "line": "2 G, 8 A in 4 GP",
+     "line": "2 G, 8 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -184,9 +184,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
+     "line": "3 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -285,9 +285,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 4.5,
-     "line": "0 G, 3 A in 4 GP",
+     "line": "0 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -303,9 +303,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
+     "line": "3 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -369,128 +369,9 @@
    "rank": 3
   },
   {
-   "name": "Chris McCorkle",
-   "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
-   "score": 45.8,
-   "players": [
-    {
-     "name": "Daxon Rudolph",
-     "country": "canada",
-     "score": 4.5,
-     "line": "0 G, 3 A in 4 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "CAN"
-    },
-    {
-     "name": "Goalies (United States)",
-     "country": "united-states",
-     "pos": "G",
-     "score": 10.8,
-     "line": "117 saves / 126 shots",
-     "live": false,
-     "abbr": "USA"
-    },
-    {
-     "name": "Axel Elofsson",
-     "country": "sweden",
-     "score": 0.0,
-     "line": "0 G, 0 A in 1 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SWE"
-    },
-    {
-     "name": "Max Westergård",
-     "country": "finland",
-     "score": 4.5,
-     "line": "1 G, 3 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "FIN"
-    },
-    {
-     "name": "Václav Nestrašil",
-     "country": "czechia",
-     "score": 5.5,
-     "line": "3 G, 1 A in 3 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "CZE"
-    },
-    {
-     "name": "Jonah Neuenschwander",
-     "country": "switzerland",
-     "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
-     "pos": "F",
-     "live": false,
-     "abbr": "SUI"
-    },
-    {
-     "name": "David Lewandowski",
-     "country": "germany",
-     "score": 2.5,
-     "line": "1 G, 1 A in 4 GP",
-     "pos": "F",
-     "live": true,
-     "abbr": "GER"
-    },
-    {
-     "name": "Adam Goljer",
-     "country": "slovakia",
-     "score": 3.5,
-     "line": "1 G, 1 A in 4 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "SVK"
-    },
-    {
-     "name": "Krisjanis Sarts",
-     "country": "latvia",
-     "score": 0.0,
-     "line": "0 G, 0 A in 4 GP",
-     "pos": "D",
-     "live": false,
-     "abbr": "LAT"
-    },
-    {
-     "name": "Tinus Luc Koblar",
-     "country": "norway",
-     "score": 4.0,
-     "line": "0 G, 4 A in 4 GP",
-     "pos": "F",
-     "live": true,
-     "abbr": "NOR"
-    },
-    {
-     "name": "Podium prediction",
-     "pos": "",
-     "line": "G: Canada / S: Finland / B: Czechia",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "MVP pick",
-     "pos": "",
-     "line": "Braeden Cootes",
-     "score": null,
-     "abbr": ""
-    },
-    {
-     "name": "Spengler Cup pick",
-     "pos": "",
-     "line": "U.S. Collegiate Selects",
-     "score": 5,
-     "abbr": ""
-    }
-   ],
-   "rank": 4
-  },
-  {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 45.8,
+   "score": 46.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -523,9 +404,9 @@
      "name": "Matias Vanhanen",
      "country": "finland",
      "score": 11.0,
-     "line": "2 G, 8 A in 4 GP",
+     "line": "2 G, 8 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -541,9 +422,9 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -13.2,
-     "line": "91 saves / 106 shots",
-     "live": false,
+     "score": -12.9,
+     "line": "92 saves / 107 shots",
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -604,6 +485,125 @@
      "abbr": ""
     }
    ],
+   "rank": 4
+  },
+  {
+   "name": "Chris McCorkle",
+   "note": "Docked game 1 of CZE/NOR (Dec 26). Stats from that game don't count for this team.",
+   "score": 45.8,
+   "players": [
+    {
+     "name": "Daxon Rudolph",
+     "country": "canada",
+     "score": 4.5,
+     "line": "0 G, 3 A in 4 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "CAN"
+    },
+    {
+     "name": "Goalies (United States)",
+     "country": "united-states",
+     "pos": "G",
+     "score": 10.8,
+     "line": "117 saves / 126 shots",
+     "live": false,
+     "abbr": "USA"
+    },
+    {
+     "name": "Axel Elofsson",
+     "country": "sweden",
+     "score": 0.0,
+     "line": "0 G, 0 A in 1 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SWE"
+    },
+    {
+     "name": "Max Westergård",
+     "country": "finland",
+     "score": 4.5,
+     "line": "1 G, 3 A in 5 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "FIN"
+    },
+    {
+     "name": "Václav Nestrašil",
+     "country": "czechia",
+     "score": 5.5,
+     "line": "3 G, 1 A in 3 GP",
+     "pos": "F",
+     "live": false,
+     "abbr": "CZE"
+    },
+    {
+     "name": "Jonah Neuenschwander",
+     "country": "switzerland",
+     "score": 5.5,
+     "line": "3 G, 1 A in 5 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "SUI"
+    },
+    {
+     "name": "David Lewandowski",
+     "country": "germany",
+     "score": 2.5,
+     "line": "1 G, 1 A in 4 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "GER"
+    },
+    {
+     "name": "Adam Goljer",
+     "country": "slovakia",
+     "score": 3.5,
+     "line": "1 G, 1 A in 4 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "SVK"
+    },
+    {
+     "name": "Krisjanis Sarts",
+     "country": "latvia",
+     "score": 0.0,
+     "line": "0 G, 0 A in 4 GP",
+     "pos": "D",
+     "live": false,
+     "abbr": "LAT"
+    },
+    {
+     "name": "Tinus Luc Koblar",
+     "country": "norway",
+     "score": 4.0,
+     "line": "0 G, 4 A in 4 GP",
+     "pos": "F",
+     "live": true,
+     "abbr": "NOR"
+    },
+    {
+     "name": "Podium prediction",
+     "pos": "",
+     "line": "G: Canada / S: Finland / B: Czechia",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "MVP pick",
+     "pos": "",
+     "line": "Braeden Cootes",
+     "score": null,
+     "abbr": ""
+    },
+    {
+     "name": "Spengler Cup pick",
+     "pos": "",
+     "line": "U.S. Collegiate Selects",
+     "score": 5,
+     "abbr": ""
+    }
+   ],
    "rank": 5
   },
   {
@@ -642,9 +642,9 @@
      "name": "Max Westergård",
      "country": "finland",
      "score": 4.5,
-     "line": "1 G, 3 A in 4 GP",
+     "line": "1 G, 3 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -660,9 +660,9 @@
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
+     "line": "1 G, 2 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -761,9 +761,9 @@
      "name": "Oscar Hemming",
      "country": "finland",
      "score": 11.0,
-     "line": "4 G, 5 A in 4 GP",
+     "line": "4 G, 5 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -779,9 +779,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
+     "line": "3 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -882,7 +882,7 @@
      "pos": "G",
      "score": 0.3,
      "line": "73 saves / 81 shots",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -898,9 +898,9 @@
      "name": "Lars Steiner",
      "country": "switzerland",
      "score": 3.5,
-     "line": "1 G, 2 A in 4 GP",
+     "line": "1 G, 2 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -999,9 +999,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 4.5,
-     "line": "0 G, 3 A in 4 GP",
+     "line": "0 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1017,9 +1017,9 @@
      "name": "Jonah Neuenschwander",
      "country": "switzerland",
      "score": 5.5,
-     "line": "3 G, 1 A in 4 GP",
+     "line": "3 G, 1 A in 5 GP",
      "pos": "F",
-     "live": false,
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1085,7 +1085,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 30.8,
+   "score": 31.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1118,9 +1118,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 4.5,
-     "line": "0 G, 3 A in 4 GP",
+     "line": "0 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1136,9 +1136,9 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -13.2,
-     "line": "91 saves / 106 shots",
-     "live": false,
+     "score": -12.9,
+     "line": "92 saves / 107 shots",
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 24.3,
+   "score": 24.6,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1237,9 +1237,9 @@
      "name": "Lasse Boelius",
      "country": "finland",
      "score": 4.5,
-     "line": "0 G, 3 A in 4 GP",
+     "line": "0 G, 3 A in 5 GP",
      "pos": "D",
-     "live": false,
+     "live": true,
      "abbr": "FIN"
     },
     {
@@ -1255,9 +1255,9 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -13.2,
-     "line": "91 saves / 106 shots",
-     "live": false,
+     "score": -12.9,
+     "line": "92 saves / 107 shots",
+     "live": true,
      "abbr": "SUI"
     },
     {
@@ -1357,8 +1357,8 @@
     "country": "finland",
     "pos": "F",
     "score": 11.0,
-    "live": false,
-    "line": "2 G, 8 A in 4 GP",
+    "live": true,
+    "line": "2 G, 8 A in 5 GP",
     "abbr": "FIN"
    },
    {
@@ -1375,8 +1375,8 @@
     "country": "switzerland",
     "pos": "D",
     "score": 10.0,
-    "live": false,
-    "line": "2 G, 4 A in 4 GP",
+    "live": true,
+    "line": "2 G, 4 A in 5 GP",
     "abbr": "SUI"
    },
    {
@@ -1438,5 +1438,5 @@
    }
   ]
  },
- "updated": "2027-01-02T18:10:06+00:00"
+ "updated": "2027-01-02T18:15:11+00:00"
 }
