@@ -133,7 +133,7 @@
   {
    "name": "Hassaan Inayatali",
    "note": "",
-   "score": 48.8,
+   "score": 49.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -184,8 +184,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -10.2,
-     "line": "101 saves / 116 shots",
+     "score": -9.9,
+     "line": "102 saves / 117 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -609,7 +609,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 44.8,
+   "score": 45.7,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -642,8 +642,8 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": 1.8,
-     "line": "78 saves / 86 shots",
+     "score": 2.7,
+     "line": "81 saves / 89 shots",
      "live": true,
      "abbr": "FIN"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 36.8,
+   "score": 37.1,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1017,8 +1017,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -10.2,
-     "line": "101 saves / 116 shots",
+     "score": -9.9,
+     "line": "102 saves / 117 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1204,7 +1204,7 @@
   {
    "name": "Dom Fischer",
    "note": "",
-   "score": 27.3,
+   "score": 27.6,
    "players": [
     {
      "name": "Cole Reschny",
@@ -1255,8 +1255,8 @@
      "name": "Goalies (Switzerland)",
      "country": "switzerland",
      "pos": "G",
-     "score": -10.2,
-     "line": "101 saves / 116 shots",
+     "score": -9.9,
+     "line": "102 saves / 117 shots",
      "live": true,
      "abbr": "SUI"
     },
@@ -1438,5 +1438,5 @@
    }
   ]
  },
- "updated": "2027-01-02T18:50:50+00:00"
+ "updated": "2027-01-02T19:06:04+00:00"
 }
