@@ -133,7 +133,7 @@
   {
    "name": "Mark Weinstein",
    "note": "",
-   "score": 52.7,
+   "score": 54.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -157,8 +157,8 @@
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -13.8,
-     "line": "80 saves / 94 shots",
+     "score": -12.3,
+     "line": "85 saves / 99 shots",
      "live": true,
      "abbr": "SWE"
     },
@@ -966,7 +966,7 @@
   {
    "name": "Joey Verkerke",
    "note": "",
-   "score": 35.2,
+   "score": 36.7,
    "players": [
     {
      "name": "Landon DuPont",
@@ -990,8 +990,8 @@
      "name": "Goalies (Sweden)",
      "country": "sweden",
      "pos": "G",
-     "score": -13.8,
-     "line": "80 saves / 94 shots",
+     "score": -12.3,
+     "line": "85 saves / 99 shots",
      "live": true,
      "abbr": "SWE"
     },
@@ -1438,5 +1438,5 @@
    }
   ]
  },
- "updated": "2027-01-02T20:42:40+00:00"
+ "updated": "2027-01-02T20:48:23+00:00"
 }
