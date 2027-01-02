@@ -76,7 +76,7 @@
      "score": 9.0,
      "line": "0 G, 6 A in 5 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -103,7 +103,7 @@
      "score": 1.5,
      "line": "0 G, 1 A in 5 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -195,7 +195,7 @@
      "score": 9.0,
      "line": "0 G, 6 A in 5 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -222,7 +222,7 @@
      "score": 7.5,
      "line": "1 G, 6 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -314,7 +314,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -341,7 +341,7 @@
      "score": 5.5,
      "line": "1 G, 4 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -433,7 +433,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -460,7 +460,7 @@
      "score": 10.5,
      "line": "5 G, 3 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -552,7 +552,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -579,7 +579,7 @@
      "score": 4.0,
      "line": "0 G, 4 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -671,7 +671,7 @@
      "score": 9.0,
      "line": "0 G, 6 A in 5 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -698,7 +698,7 @@
      "score": 10.5,
      "line": "5 G, 3 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -728,7 +728,7 @@
   {
    "name": "Paul Fischer",
    "note": "",
-   "score": 43.9,
+   "score": 44.2,
    "players": [
     {
      "name": "Daxon Rudolph",
@@ -761,8 +761,8 @@
      "name": "Goalies (Finland)",
      "country": "finland",
      "pos": "G",
-     "score": 0.9,
-     "line": "75 saves / 83 shots",
+     "score": 1.2,
+     "line": "76 saves / 84 shots",
      "live": true,
      "abbr": "FIN"
     },
@@ -790,7 +790,7 @@
      "score": 9.0,
      "line": "0 G, 6 A in 5 GP",
      "pos": "D",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -817,7 +817,7 @@
      "score": 1.0,
      "line": "0 G, 1 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -909,7 +909,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -936,7 +936,7 @@
      "score": 5.5,
      "line": "1 G, 4 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1028,7 +1028,7 @@
      "score": 4.5,
      "line": "3 G, 0 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -1055,7 +1055,7 @@
      "score": 1.0,
      "line": "0 G, 1 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1147,7 +1147,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -1174,7 +1174,7 @@
      "score": 5.5,
      "line": "1 G, 4 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1266,7 +1266,7 @@
      "score": 2.5,
      "line": "1 G, 1 A in 4 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "GER"
     },
     {
@@ -1293,7 +1293,7 @@
      "score": 5.5,
      "line": "1 G, 4 A in 5 GP",
      "pos": "F",
-     "live": true,
+     "live": false,
      "abbr": "NOR"
     },
     {
@@ -1384,7 +1384,7 @@
     "country": "germany",
     "pos": "D",
     "score": 9.0,
-    "live": true,
+    "live": false,
     "line": "0 G, 6 A in 5 GP",
     "abbr": "GER"
    },
@@ -1411,7 +1411,7 @@
     "country": "norway",
     "pos": "F",
     "score": 10.5,
-    "live": true,
+    "live": false,
     "line": "5 G, 3 A in 5 GP",
     "abbr": "NOR"
    },
@@ -1438,5 +1438,5 @@
    }
   ]
  },
- "updated": "2027-01-02T18:30:30+00:00"
+ "updated": "2027-01-02T18:35:35+00:00"
 }
