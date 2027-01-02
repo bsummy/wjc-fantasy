@@ -966,7 +966,7 @@
   {
    "name": "Jack Fischer",
    "note": "",
-   "score": 34.7,
+   "score": 36.2,
    "players": [
     {
      "name": "Landon DuPont",
@@ -1025,8 +1025,8 @@
     {
      "name": "Tobias Krestan",
      "country": "germany",
-     "score": 3.0,
-     "line": "2 G, 0 A in 5 GP",
+     "score": 4.5,
+     "line": "3 G, 0 A in 5 GP",
      "pos": "F",
      "live": true,
      "abbr": "GER"
@@ -1438,5 +1438,5 @@
    }
   ]
  },
- "updated": "2027-01-02T18:25:22+00:00"
+ "updated": "2027-01-02T18:30:30+00:00"
 }
